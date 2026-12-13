@@ -1,0 +1,3033 @@
+[
+  {
+    "sourceStart": 1,
+    "sourceEnd": 4,
+    "question": "When approaching a crosswalk where a blind pedestrian is waiting to cross, you must:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 5,
+    "sourceEnd": 8,
+    "question": "If you see a pedestrian with a guide dog or white cane waiting to cross at a corner, you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 9,
+    "sourceEnd": 12,
+    "question": "You must yield to a pedestrian using a white cane or guide dog:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1"
+  },
+  {
+    "sourceStart": 13,
+    "sourceEnd": 16,
+    "question": "When approaching a person crossing the street who is using a white cane or using a guide dog, you should:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1"
+  },
+  {
+    "sourceStart": 17,
+    "sourceEnd": 20,
+    "question": "What makes it difficult for vehicle drivers to judge a motorcycle's ?speed and distance",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 21,
+    "sourceEnd": 24,
+    "question": "When a motorcyclist is passing your vehicle, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 25,
+    "sourceEnd": 28,
+    "question": "When you are following a motorcyclist, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 29,
+    "sourceEnd": 32,
+    "question": "When on the roadway, motorcycle operators:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 33,
+    "sourceEnd": 36,
+    "question": "When on the roadway, motorcycle operators:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-29; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 37,
+    "sourceEnd": 40,
+    "question": "When a school bus is stopped on the side of the road with its red lights flashing , you must:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 41,
+    "sourceEnd": 45,
+    "question": "You are approaching a school bus with its yellow hazard warning lights flashing. You should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 46,
+    "sourceEnd": 50,
+    "question": "You are approaching a school bus with its yellow hazard warning lights flashing. You should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-41; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 51,
+    "sourceEnd": 54,
+    "question": "The overhead yellow lights on a school bus indicate:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-41"
+  },
+  {
+    "sourceStart": 55,
+    "sourceEnd": 58,
+    "question": "The overhead yellow lights on a school bus indicate:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-41; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 59,
+    "sourceEnd": 62,
+    "question": "You do not have to stop for a school bus that has:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 63,
+    "sourceEnd": 66,
+    "question": "You must yield the right-of-way to an approaching emergency vehicle by:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 67,
+    "sourceEnd": 70,
+    "question": "You do not have to stop for an emergency vehicle that is:",
+    "decision": "excluded/replaced",
+    "reason": "Michigan divided-road emergency exemption is not used."
+  },
+  {
+    "sourceStart": 71,
+    "sourceEnd": 74,
+    "question": "When encountering a stationary emergency vehicle, the Michigan Move Over Law requires that drivers:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 75,
+    "sourceEnd": 78,
+    "question": "When traveling on a 2-lane roadway and an emergency vehicle is approaching, you should:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-63"
+  },
+  {
+    "sourceStart": 79,
+    "sourceEnd": 82,
+    "question": "The driver of a large truck will have the most difficulty seeing:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 83,
+    "sourceEnd": 86,
+    "question": "Why should you stay out of the open space to the right of a tractor- trailer at an intersection?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 87,
+    "sourceEnd": 92,
+    "question": "A large truck is traveling in the middle lane of three lanes of traffic going in the same direction. You want to pass. It is best to pass:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 93,
+    "sourceEnd": 98,
+    "question": "You are coming to an intersection (vehicle A). You see a tractor-trailer (vehicle B) coming to the intersection from the left and starting to turn right. What should you expect from the tractor-trailer?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-83"
+  },
+  {
+    "sourceStart": 99,
+    "sourceEnd": 102,
+    "question": "Stop no closer than __________ feet from a railroad crossing if a train is approaching.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 103,
+    "sourceEnd": 106,
+    "question": "When approaching an unprotected railroad crossing without lights or barricades, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 107,
+    "sourceEnd": 110,
+    "question": "When traffic is slow and heavy and you must cross railroad tracks before reaching the intersection, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 111,
+    "sourceEnd": 114,
+    "question": "When approaching a railroad crossing that has gates lowered with signals flashing and bells ringing, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 115,
+    "sourceEnd": 120,
+    "question": "You're intending to go straight at the next intersection. Facing a green traffic light, a funeral procession is crossing from left to right. You:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road"
+  },
+  {
+    "sourceStart": 121,
+    "sourceEnd": 124,
+    "question": "How should you approach farm machinery in the roadway?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 125,
+    "sourceEnd": 128,
+    "question": "Where might you encounter equestrians?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 129,
+    "sourceEnd": 132,
+    "question": "Where might you encounter equestrians?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-125; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 133,
+    "sourceEnd": 136,
+    "question": "If a large animal appears in your path of travel, concentrate on ___________ and maintaining directional control of your vehicle.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 137,
+    "sourceEnd": 140,
+    "question": "When pulled over by the police, where should your hands be as the officer approaches your vehicle?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 141,
+    "sourceEnd": 144,
+    "question": "Where should you stop if you are being pulled over?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 145,
+    "sourceEnd": 148,
+    "question": "Which of the following is an unsafe location to pull over for a traffic stop?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 149,
+    "sourceEnd": 152,
+    "question": "What documents are you required to show during a traffic stop?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Sharing the road"
+  },
+  {
+    "sourceStart": 153,
+    "sourceEnd": 156,
+    "question": "Where should you stop your vehicle at an intersection controlled by a stop sign with a crosswalk?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 157,
+    "sourceEnd": 160,
+    "question": "Where should you stop your vehicle at an intersection controlled by a stop sign with a sidewalk?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-153"
+  },
+  {
+    "sourceStart": 161,
+    "sourceEnd": 164,
+    "question": "Where should you stop your vehicle at an intersection controlled by a stop sign with a stop line?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-153"
+  },
+  {
+    "sourceStart": 165,
+    "sourceEnd": 168,
+    "question": "Where should you stop your vehicle at an intersection controlled only by a stop sign?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-153"
+  },
+  {
+    "sourceStart": 169,
+    "sourceEnd": 172,
+    "question": "Where should you stop your vehicle at an intersection controlled only by a stop sign?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-153; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 173,
+    "sourceEnd": 176,
+    "question": "A traffic signal that has been green for some time is:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1086; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 177,
+    "sourceEnd": 180,
+    "question": "Before turning at a T intersection from a stop, you should look:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    "sourceStart": 181,
+    "sourceEnd": 184,
+    "question": "Before entering a four-way intersection from a stop, you should look:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-198"
+  },
+  {
+    "sourceStart": 185,
+    "sourceEnd": 189,
+    "question": "You are stopped at a stop sign. Before making a right turn, you should look:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-198"
+  },
+  {
+    "sourceStart": 190,
+    "sourceEnd": 193,
+    "question": "Why should you check your rearview mirror after a turn?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-719; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 194,
+    "sourceEnd": 197,
+    "question": "When making a left turn at an intersection onto a two-way street, you should:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    "sourceStart": 198,
+    "sourceEnd": 201,
+    "question": "When making a right turn at an intersection onto a two-way street, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 202,
+    "sourceEnd": 205,
+    "question": "When crossing a road, you should select a gap that is large enough so other road users:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 206,
+    "sourceEnd": 210,
+    "question": "You are planning to drive through an intersection. Do not enter the intersection:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 211,
+    "sourceEnd": 215,
+    "question": "The pedestrian is in the middle of the street when your traffic signal changes to green. You should:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    "sourceStart": 216,
+    "sourceEnd": 219,
+    "question": "When is it legal to turn left on a red traffic signal?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 220,
+    "sourceEnd": 223,
+    "question": "When is it legal to turn right on a red traffic signal?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road"
+  },
+  {
+    "sourceStart": 224,
+    "sourceEnd": 227,
+    "question": "What is a benefit of intersections that utilize a Michigan Left?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 228,
+    "sourceEnd": 231,
+    "question": "Why are Michigan Left intersections safer than a left turn at a traditional intersection?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 232,
+    "sourceEnd": 235,
+    "question": "Unless otherwise marked, a Michigan Left is designed for:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 236,
+    "sourceEnd": 239,
+    "question": "A Michigan Left, unless otherwise marked is designed for _______.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 240,
+    "sourceEnd": 243,
+    "question": "At a roundabout, you may most likely see:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-252"
+  },
+  {
+    "sourceStart": 244,
+    "sourceEnd": 247,
+    "question": "In a multiple lane roundabout, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road"
+  },
+  {
+    "sourceStart": 248,
+    "sourceEnd": 251,
+    "question": "What benefits do roundabouts offer?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-252; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 252,
+    "sourceEnd": 255,
+    "question": "When should you enter a roundabout?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 256,
+    "sourceEnd": 259,
+    "question": "When merging onto a freeway, your vehicle speed should be:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 260,
+    "sourceEnd": 263,
+    "question": "A weave lane on a freeway is very dangerous because:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-276; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 264,
+    "sourceEnd": 267,
+    "question": "When merging onto a freeway, who must give right-of-way?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 268,
+    "sourceEnd": 271,
+    "question": "If you are entering an expressway and the acceleration lane is short, you will need:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-272; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 272,
+    "sourceEnd": 275,
+    "question": "If you are entering a freeway and the acceleration lane is short, you will need:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 276,
+    "sourceEnd": 279,
+    "question": "If you are in the far-right lane on a freeway, and want to changes lanes into the middle lane, be especially aware of:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 280,
+    "sourceEnd": 283,
+    "question": "Which lane should you drive in if you're traveling on a 3-lane freeway?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 284,
+    "sourceEnd": 287,
+    "question": "Which lane should you drive in if you're traveling on a 3-lane freeway?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-280; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 288,
+    "sourceEnd": 291,
+    "question": "You need to identify hazards farther ahead when driving at faster speeds because you:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    "sourceStart": 292,
+    "sourceEnd": 295,
+    "question": "When driving in the far right lane of a freeway, you:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 296,
+    "sourceEnd": 299,
+    "question": "When exiting a freeway, when should you signal?",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    "sourceStart": 300,
+    "sourceEnd": 303,
+    "question": "When exiting a freeway:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-304; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 304,
+    "sourceEnd": 307,
+    "question": "When getting ready to exit from a freeway, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 308,
+    "sourceEnd": 312,
+    "question": "While driving on an expressway, the exit ramp you want to use is entirely blocked my traffic. To avoid creating a hazard you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-313; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 313,
+    "sourceEnd": 317,
+    "question": "While driving on a freeway, the exit ramp you want to use is entirely blocked by traffic. To avoid creating a hazard you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 318,
+    "sourceEnd": 321,
+    "question": "When driving in rain turn on your:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 322,
+    "sourceEnd": 325,
+    "question": "After you drive through a puddle, you should _________ the brakes.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 326,
+    "sourceEnd": 329,
+    "question": "A roadway is most slippery:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 330,
+    "sourceEnd": 333,
+    "question": "A roadway is most slippery:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-326; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 334,
+    "sourceEnd": 337,
+    "question": "When it's raining, your choice of speed should be influenced most by the:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1287; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 338,
+    "sourceEnd": 341,
+    "question": "On freezing, wet days, which of the following roadways is most likely to hide spots of ice?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-342; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 342,
+    "sourceEnd": 345,
+    "question": "Why is black ice so dangerous?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 346,
+    "sourceEnd": 349,
+    "question": "How can you reduce your risk while driving in snow?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 350,
+    "sourceEnd": 353,
+    "question": "Why should you clear snow and ice off of your entire vehicle before driving?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 354,
+    "sourceEnd": 357,
+    "question": "If the oncoming driver at night fails to use low beam headlights, you can attempt to reduce glare by:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-358"
+  },
+  {
+    "sourceStart": 358,
+    "sourceEnd": 361,
+    "question": "At night, if an oncoming vehicle fails to dim its high beam headlights, you should look:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 362,
+    "sourceEnd": 367,
+    "question": "It is night. A vehicle coming toward you has its high beam headlights on which makes it hard to see the road ahead. You should look:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-358; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 368,
+    "sourceEnd": 371,
+    "question": "When facing the high-beam headlights of oncoming traffic, which action is best?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-358"
+  },
+  {
+    "sourceStart": 372,
+    "sourceEnd": 375,
+    "question": "What is the largest cause of crashes while driving in fog?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 376,
+    "sourceEnd": 379,
+    "question": "What is the best advice for drivers when a heavy fog occurs?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 380,
+    "sourceEnd": 383,
+    "question": "How can you reduce sun glare while driving?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 384,
+    "sourceEnd": 387,
+    "question": "If the sun is ahead of you, how should you position the sun visor while driving?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-380; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 388,
+    "sourceEnd": 391,
+    "question": "What challenges does city driving have?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1181; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 392,
+    "sourceEnd": 395,
+    "question": "Managing space wisely in city traffic:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 396,
+    "sourceEnd": 399,
+    "question": "Before turning right in an urban area with a bike lane, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 400,
+    "sourceEnd": 403,
+    "question": "In urban areas, who are frequent road users besides passenger vehicles?",
+    "decision": "excluded/replaced",
+    "reason": "General urban-road-user trivia; sharing-road topics covered."
+  },
+  {
+    "sourceStart": 404,
+    "sourceEnd": 407,
+    "question": "On a rural road, it is more difficult to recover from an error because:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 408,
+    "sourceEnd": 411,
+    "question": "On a rural road, utility lines, mailboxes and reflectors give clues to the location of:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 412,
+    "sourceEnd": 415,
+    "question": "Driving on rural roadways can be especially hazardous due to:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-404; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 416,
+    "sourceEnd": 419,
+    "question": "Which of the following helps determine a safe speed in a rural environment?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1287"
+  },
+  {
+    "sourceStart": 420,
+    "sourceEnd": 423,
+    "question": "Which of the following helps determine a safe speed in a rural environment?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1287; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 424,
+    "sourceEnd": 427,
+    "question": "What is the most common type of crash in a construction zone?",
+    "decision": "excluded/replaced",
+    "reason": "Unsupported most-common-crash statistic."
+  },
+  {
+    "sourceStart": 428,
+    "sourceEnd": 431,
+    "question": "How can you reduce risk while driving through a construction zone?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 432,
+    "sourceEnd": 435,
+    "question": "How can you reduce risk while driving through a construction zone?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-428; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 436,
+    "sourceEnd": 440,
+    "question": "You are driving on a freeway and approaching a construction zone. The speed limit may reduce to ____ mph when workers are present, yet allow traffic to return to the normally posted speed when workers are absent.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 441,
+    "sourceEnd": 444,
+    "question": "When driving through freeway work zones, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 445,
+    "sourceEnd": 448,
+    "question": "You can get a little better traction on wet roads by driving:",
+    "decision": "excluded/replaced",
+    "reason": "Tire-track claim not supported by handbook."
+  },
+  {
+    "sourceStart": 449,
+    "sourceEnd": 452,
+    "question": "When roads are slippery, you should:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-495"
+  },
+  {
+    "sourceStart": 453,
+    "sourceEnd": 456,
+    "question": "A good indication that hydroplaning can occur is when:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 457,
+    "sourceEnd": 460,
+    "question": "How can you reduce your risk of hydroplaning?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 461,
+    "sourceEnd": 464,
+    "question": "Most shoulders have _____ traction than the paved roadway which can make off-road situations dangerous.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 465,
+    "sourceEnd": 468,
+    "question": "How should you hold the steering wheel in an off-road recovery situation?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Speed & emergencies"
+  },
+  {
+    "sourceStart": 469,
+    "sourceEnd": 472,
+    "question": "If you must stop suddenly and your vehicle is equipped with ABS, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 473,
+    "sourceEnd": 476,
+    "question": "If you must stop suddenly and your vehicle is equipped with ABS, you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-469; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 477,
+    "sourceEnd": 480,
+    "question": "If you must stop suddenly and your vehicle is not equipped with ABS, you should:",
+    "decision": "excluded/replaced",
+    "reason": "Model-dependent non-ABS technique; use owner manual."
+  },
+  {
+    "sourceStart": 481,
+    "sourceEnd": 485,
+    "question": "Your vehicle is skidding. What should you do?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-491"
+  },
+  {
+    "sourceStart": 486,
+    "sourceEnd": 490,
+    "question": "Your vehicle is skidding. What should you do?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-491; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 491,
+    "sourceEnd": 494,
+    "question": "If your vehicle starts to lose traction on the roadway, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Speed & emergencies"
+  },
+  {
+    "sourceStart": 495,
+    "sourceEnd": 498,
+    "question": "The best way to prevent skidding on a slippery road surface is:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Speed & emergencies"
+  },
+  {
+    "sourceStart": 499,
+    "sourceEnd": 502,
+    "question": "The primary problem associated with front-wheel lock up when braking on a slick surface is:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 503,
+    "sourceEnd": 506,
+    "question": "The primary problem associated with front-wheel lock up when braking on a slick surface is:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-499; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 507,
+    "sourceEnd": 510,
+    "question": "If you experience a vehicle breakdown, what is the top priority?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Speed & emergencies"
+  },
+  {
+    "sourceStart": 511,
+    "sourceEnd": 514,
+    "question": "If you experience a vehicle breakdown, how can you help other roadway users safely see you?",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/"
+  },
+  {
+    "sourceStart": 515,
+    "sourceEnd": 518,
+    "question": "When the temperature light comes on as you are driving, it usually means that the:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 519,
+    "sourceEnd": 522,
+    "question": "What action should you take first if the accelerator sticks and you need to stop quickly?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 523,
+    "sourceEnd": 526,
+    "question": "What should you do if your headlights fail?",
+    "decision": "excluded/replaced",
+    "reason": "Headlight failure procedure not specified by handbook."
+  },
+  {
+    "sourceStart": 527,
+    "sourceEnd": 530,
+    "question": "Why is it dangerous to drive with one brake light out?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-763; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 531,
+    "sourceEnd": 534,
+    "question": "If your vehicle's brakes fail completely, you may be able to stop safely by:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 535,
+    "sourceEnd": 538,
+    "question": "If your vehicle's brakes fail completely, you may be able to stop safely by:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-531; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 539,
+    "sourceEnd": 542,
+    "question": "If you experience sudden brake failure while driving, you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-531; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 543,
+    "sourceEnd": 546,
+    "question": "If a front tire blows out, you might feel:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-555; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 547,
+    "sourceEnd": 550,
+    "question": "If a rear tire blows out, you might experience:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-555; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 551,
+    "sourceEnd": 554,
+    "question": "When a tire blowout occurs, the first thing you should do is:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-555; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 555,
+    "sourceEnd": 558,
+    "question": "When you have a tire blowout, what should you do first?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Speed & emergencies"
+  },
+  {
+    "sourceStart": 559,
+    "sourceEnd": 562,
+    "question": "If you must leave the roadway at a high speed and no open space is available, you should:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 563,
+    "sourceEnd": 566,
+    "question": "The best way to control consequences of a collision if you cannot avoid it, is to:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 567,
+    "sourceEnd": 572,
+    "question": "You are driving in two-way traffic. An oncoming driver drifts into your lane and is headed straight for you. ?Which is a good rule to remember",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 573,
+    "sourceEnd": 576,
+    "question": "If you must leave the roadway at high speed with no open space to travel, choose to hit a small object with:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 577,
+    "sourceEnd": 580,
+    "question": "?Which of the following is the most important part of your vehicle",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 581,
+    "sourceEnd": 584,
+    "question": "?How often should you check the air pressure in your vehicle's tires",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 585,
+    "sourceEnd": 588,
+    "question": "You can check your tire's tread depth using a:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 589,
+    "sourceEnd": 592,
+    "question": "Proper tread depth in your vehicle's tires helps to maintain traction ______ and",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 593,
+    "sourceEnd": 596,
+    "question": "As vehicle technology advances, it is important for drivers to understand their vehicle's systems, including:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-605; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 597,
+    "sourceEnd": 600,
+    "question": "How can a driver learn about the technology systems in their ?vehicle",
+    "decision": "merged",
+    "reason": "Concept covered by bank-605; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 601,
+    "sourceEnd": 604,
+    "question": "Anytime a safety or driver assistance technology is activated it can be a sign that:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-605; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 605,
+    "sourceEnd": 608,
+    "question": "Regarding the current technology in vehicles, who is responsible for driving?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 609,
+    "sourceEnd": 612,
+    "question": "Will the Tire Pressure Monitory Systems always alert you when your tires aren't at the correct pressure?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 613,
+    "sourceEnd": 616,
+    "question": "Lane departure warning systems work by reading the lane lines on the road with ____________.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 617,
+    "sourceEnd": 620,
+    "question": "When the blind spot warning system detects a vehicle in your blind spot, you'll typically see a warning light on the _________ mirror.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 621,
+    "sourceEnd": 624,
+    "question": "Some automatic emergency steering systems only activate after a driver has initiated:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 625,
+    "sourceEnd": 628,
+    "question": "What vehicle technology is ESC?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 629,
+    "sourceEnd": 632,
+    "question": "The overwhelming majority of crashes are the result of:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 633,
+    "sourceEnd": 636,
+    "question": "What is the benefit of Automatic Emergency Braking (AEB)?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 637,
+    "sourceEnd": 640,
+    "question": "If the left turn crash avoidance system detects a potential collision, it may prevent the crash by:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 641,
+    "sourceEnd": 644,
+    "question": "Who can your driving coach be while on a Level 1 License?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 645,
+    "sourceEnd": 648,
+    "question": "While on a Level 1 License, what age must your licensed driving coach be?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-641; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 649,
+    "sourceEnd": 652,
+    "question": "Kelsey's Law requires that a driver on a Level _______ License may not use their cell phone while driving.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 653,
+    "sourceEnd": 656,
+    "question": "Kelsey's Law bans _______________ for Level 1 and 2 Intermediate licensed drivers.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-649; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 657,
+    "sourceEnd": 660,
+    "question": "PDA stands for:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1189; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 661,
+    "sourceEnd": 664,
+    "question": "How does the Perceive, Decide and Act system benefit the driver?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1189; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 665,
+    "sourceEnd": 668,
+    "question": "PDA stands for:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1189; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 669,
+    "sourceEnd": 673,
+    "question": "While driving, a trash can blows into your path. Which of these is the first step in organizing your driving brain to avoid hitting the trash can?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1189; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 674,
+    "sourceEnd": 677,
+    "question": "When parked at a curb, which direction should you approach to enter the vehicle?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 678,
+    "sourceEnd": 681,
+    "question": "Tread worn down to the wear bars means your tires:",
+    "decision": "excluded/replaced",
+    "reason": "Wear-bar specification not in handbook."
+  },
+  {
+    "sourceStart": 682,
+    "sourceEnd": 685,
+    "question": "While performing your pre-driving check, you can accurately determine your tire pressure by:",
+    "decision": "excluded/replaced",
+    "reason": "Tire gauge question not directly supported by handbook."
+  },
+  {
+    "sourceStart": 686,
+    "sourceEnd": 689,
+    "question": "Each time you drive, make a pre-driving check of:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 690,
+    "sourceEnd": 694,
+    "question": "You have a vehicle with a push button start. Before pushing the start button:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 695,
+    "sourceEnd": 698,
+    "question": "A common error in vehicles with push button start is that a driver may forget to:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 699,
+    "sourceEnd": 702,
+    "question": "When properly adjusted, head restraints provide the most protection when a vehicle:",
+    "decision": "excluded/replaced",
+    "reason": "Head-restraint impact-direction trivia not specified."
+  },
+  {
+    "sourceStart": 703,
+    "sourceEnd": 706,
+    "question": "When driving a vehicle with air bags, you are safest when seated:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Passenger safety"
+  },
+  {
+    "sourceStart": 707,
+    "sourceEnd": 710,
+    "question": "Which one of the following is an advantage of using the enhanced mirror setting?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1331; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 711,
+    "sourceEnd": 714,
+    "question": "You adjust the mirrors:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-686; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 715,
+    "sourceEnd": 718,
+    "question": "Your vehicle's outside mirrors should be adjusted in a way that:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont1/"
+  },
+  {
+    "sourceStart": 719,
+    "sourceEnd": 722,
+    "question": "Which of the following is true regarding mirrors?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Passenger safety"
+  },
+  {
+    "sourceStart": 723,
+    "sourceEnd": 726,
+    "question": "Air bags are designed to:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont1"
+  },
+  {
+    "sourceStart": 727,
+    "sourceEnd": 730,
+    "question": "If the head restraint is adjusted properly, it should:",
+    "decision": "excluded/replaced",
+    "reason": "Head restraint geometry not specified."
+  },
+  {
+    "sourceStart": 731,
+    "sourceEnd": 734,
+    "question": "Your seat should be adjusted so:",
+    "decision": "excluded/replaced",
+    "reason": "Pedal/heel geometry not specified."
+  },
+  {
+    "sourceStart": 735,
+    "sourceEnd": 738,
+    "question": "Safety belts provide maximum protection when you are seated:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont1"
+  },
+  {
+    "sourceStart": 739,
+    "sourceEnd": 742,
+    "question": "When preparing to move your vehicle:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-686; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 743,
+    "sourceEnd": 746,
+    "question": "In inclement weather, is it safe to use cruise control?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1287; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 747,
+    "sourceEnd": 750,
+    "question": "What is the dead pedal?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 751,
+    "sourceEnd": 754,
+    "question": "Which foot should you use to control the accelerator and brake pedals?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 755,
+    "sourceEnd": 758,
+    "question": "Emergency flashers will warn other drivers:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-507"
+  },
+  {
+    "sourceStart": 759,
+    "sourceEnd": 762,
+    "question": "Which of these is an appropriate use of the horn?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Driver readiness"
+  },
+  {
+    "sourceStart": 763,
+    "sourceEnd": 766,
+    "question": "When should you use your low-beam headlights?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 767,
+    "sourceEnd": 770,
+    "question": "How far before a turn should you signal?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Driver readiness"
+  },
+  {
+    "sourceStart": 771,
+    "sourceEnd": 774,
+    "question": "How far before a turn should you signal?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-767; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 775,
+    "sourceEnd": 778,
+    "question": "A good habit is to _____ before your gas gauge reaches a quarter of a tank.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 779,
+    "sourceEnd": 782,
+    "question": "When the temperature light comes on as you are driving, it usually means that the:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-515; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 783,
+    "sourceEnd": 786,
+    "question": "If the red parking brake light is on, what does this indicate?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 787,
+    "sourceEnd": 790,
+    "question": "If you're not familiar with the vehicle's instrument panel:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-605; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 791,
+    "sourceEnd": 794,
+    "question": "A body at rest tends to remain at rest is defined as:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 795,
+    "sourceEnd": 798,
+    "question": "______ is the primary reason that safety belts are important to a driver in a crash.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont1"
+  },
+  {
+    "sourceStart": 799,
+    "sourceEnd": 802,
+    "question": "Unless traction of the tires on the road is great enough to overcome _______, the car will slide to the outside of the turn.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-495; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 803,
+    "sourceEnd": 806,
+    "question": "The more ____________ a moving object has, the harder it is to stop.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 807,
+    "sourceEnd": 810,
+    "question": "The best time to adjust speed to steer through a curve is:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-819"
+  },
+  {
+    "sourceStart": 811,
+    "sourceEnd": 814,
+    "question": "Most collisions occur at curves because:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-819; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 815,
+    "sourceEnd": 818,
+    "question": "A vehicle driven into a curve tends to ________________.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-819; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 819,
+    "sourceEnd": 822,
+    "question": "On a sharp curve, you should use your brakes to slow your vehicle:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 823,
+    "sourceEnd": 826,
+    "question": "When you brake, the weight of your vehicle shifts to the:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 827,
+    "sourceEnd": 830,
+    "question": "When you accelerate, the weight of your vehicle shifts:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 831,
+    "sourceEnd": 834,
+    "question": "When you turn, the weight of your vehicle shifts:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 835,
+    "sourceEnd": 838,
+    "question": "What is the danger of braking and turning at the same time?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-495; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 839,
+    "sourceEnd": 842,
+    "question": "To drive straight forward, you should look:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-851"
+  },
+  {
+    "sourceStart": 843,
+    "sourceEnd": 846,
+    "question": "While turning right, turning the steering wheel too slowly will cause you to:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-198; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 847,
+    "sourceEnd": 850,
+    "question": "If you feel a vibration of the tires through the steering wheel, that may be an indicator that the:",
+    "decision": "excluded/replaced",
+    "reason": "Vibration has multiple possible causes."
+  },
+  {
+    "sourceStart": 851,
+    "sourceEnd": 854,
+    "question": "To steer a vehicle smoothly and precisely, look:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 855,
+    "sourceEnd": 858,
+    "question": "When accelerating it is important to know:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 859,
+    "sourceEnd": 862,
+    "question": "To make small adjustments while parking, use:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1423; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 863,
+    "sourceEnd": 866,
+    "question": "To complete a pass in high-speed traffic use:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1307; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 867,
+    "sourceEnd": 870,
+    "question": "To slowly exit a parking space use:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1423; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 871,
+    "sourceEnd": 874,
+    "question": "Deceleration can be done by braking or:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1303; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 875,
+    "sourceEnd": 878,
+    "question": "Using the \"Squeeze\" braking technique rather than slamming the brake to the floor will assist in:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-495; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 879,
+    "sourceEnd": 882,
+    "question": "Proper braking requires that the ____________ of the food is on the pedal:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 883,
+    "sourceEnd": 886,
+    "question": "Proper braking requires that the ____________ of the foot is on the pedal:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 887,
+    "sourceEnd": 890,
+    "question": "To control brake pressure, use your:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 891,
+    "sourceEnd": 894,
+    "question": "Which steering technique is correct when backing?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1418; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 895,
+    "sourceEnd": 898,
+    "question": "While backing, to see clearly in the direction your vehicle is moving:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1418"
+  },
+  {
+    "sourceStart": 899,
+    "sourceEnd": 902,
+    "question": "If you are backing up and want the rear of the vehicle to go left, be aware that the front of the vehicle:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1418; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 903,
+    "sourceEnd": 906,
+    "question": "When steering in reverse, vehicle movement is ______ compared to steering forward.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 907,
+    "sourceEnd": 910,
+    "question": "When the driver is exiting a vehicle, use __________ to ensure body position is turned to view traffic from the rear",
+    "decision": "merged",
+    "reason": "Concept covered by bank-927; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 911,
+    "sourceEnd": 914,
+    "question": "The \"Dutch Reach\" provides a way for a driver to ensure safety of ___________before they exiting the vehicle",
+    "decision": "merged",
+    "reason": "Concept covered by bank-927; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 915,
+    "sourceEnd": 918,
+    "question": "When parked at a curb the driver should use the Dutch Reach by using _____ to open the door.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-927; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 919,
+    "sourceEnd": 922,
+    "question": "Who should use the Dutch Reach when exiting the vehicle to avoid striking an approaching bicyclist?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-927; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 923,
+    "sourceEnd": 926,
+    "question": "After putting your vehicle in park, check to see that _________ to avoid problems when you return.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-686; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 927,
+    "sourceEnd": 930,
+    "question": "Before exiting your vehicle:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Parking & backing"
+  },
+  {
+    "sourceStart": 931,
+    "sourceEnd": 934,
+    "question": "Before exiting your vehicle, ensure that children under ____ exit the vehicle or are supervised by someone 13 or older.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont1"
+  },
+  {
+    "sourceStart": 935,
+    "sourceEnd": 938,
+    "question": "When parking next to another vehicle, to avoid \"door dings\":",
+    "decision": "merged",
+    "reason": "Concept covered by bank-927; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 939,
+    "sourceEnd": 942,
+    "question": "Signs, signals, and road markings provide information:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-963; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 943,
+    "sourceEnd": 946,
+    "question": "Signs, signals, and road markings provide information:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-963; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 947,
+    "sourceEnd": 950,
+    "question": "The purpose of traffic control devices is to:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-963; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 951,
+    "sourceEnd": 954,
+    "question": "What does this traffic sign mean?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road"
+  },
+  {
+    "sourceStart": 955,
+    "sourceEnd": 958,
+    "question": "What does this traffic sign mean?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-951; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 959,
+    "sourceEnd": 962,
+    "question": "A yellow pennant shaped sign means:",
+    "decision": "excluded/replaced",
+    "reason": "Sign shape not shown in handbook text; avoid missing image dependency."
+  },
+  {
+    "sourceStart": 963,
+    "sourceEnd": 966,
+    "question": "The purpose of a regulatory sign is to:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 967,
+    "sourceEnd": 970,
+    "question": "?Which of these is an example of a regulatory sign",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 971,
+    "sourceEnd": 974,
+    "question": "Warning signs warn drivers:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 975,
+    "sourceEnd": 978,
+    "question": "The purpose of a guide sign is to:",
+    "decision": "excluded/replaced",
+    "reason": "Guide-sign topic not directly supported by handbook."
+  },
+  {
+    "sourceStart": 979,
+    "sourceEnd": 982,
+    "question": "?What does a flashing red traffic signal mean",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-983"
+  },
+  {
+    "sourceStart": 983,
+    "sourceEnd": 986,
+    "question": "?What should you do at a flashing red traffic signal",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 987,
+    "sourceEnd": 990,
+    "question": "A flashing yellow turn arrow tells you oncoming through traffic has a:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-991; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 991,
+    "sourceEnd": 994,
+    "question": "A flashing yellow arrow in the left turn lane:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road"
+  },
+  {
+    "sourceStart": 995,
+    "sourceEnd": 998,
+    "question": "A flashing yellow arrow in the left turn lane:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-991; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 999,
+    "sourceEnd": 1002,
+    "question": "A solid white line between lanes of traffic moving in the same direction:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 1003,
+    "sourceEnd": 1006,
+    "question": "Broken white lines:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1007,
+    "sourceEnd": 1010,
+    "question": "Yellow lines separate:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1011,
+    "sourceEnd": 1014,
+    "question": "A broken yellow line means:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1015,
+    "sourceEnd": 1018,
+    "question": "In Michigan, a driver's license is issued and regulated by:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1019,
+    "sourceEnd": 1022,
+    "question": "Serving as proof that a driver is financially responsible and can pay for damages resulting from a crash, Michigan requires that all drivers carry:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against financial-responsibility-insurance-requirements-and-collisions"
+  },
+  {
+    "sourceStart": 1023,
+    "sourceEnd": 1026,
+    "question": "Passing state licensing requirements means a new driver is _______ driver.",
+    "decision": "excluded/replaced",
+    "reason": "License skill-level opinion not a California law."
+  },
+  {
+    "sourceStart": 1027,
+    "sourceEnd": 1030,
+    "question": "In Michigan, carrying proof of automobile insurance is required by law to prove that the driver can be _________________ damages caused by a crash",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1019"
+  },
+  {
+    "sourceStart": 1031,
+    "sourceEnd": 1034,
+    "question": "Right of way laws are written:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1043; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1035,
+    "sourceEnd": 1038,
+    "question": "Yielding the right of way means:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    "sourceStart": 1039,
+    "sourceEnd": 1042,
+    "question": "You have the right of way only:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1043; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1043,
+    "sourceEnd": 1046,
+    "question": "When should you yield your legal right of way?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1047,
+    "sourceEnd": 1050,
+    "question": "When should you yield your legal right of way?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1043; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1051,
+    "sourceEnd": 1054,
+    "question": "If two vehicles approach an uncontrolled intersection at approximately the same time, who must yield?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1055,
+    "sourceEnd": 1059,
+    "question": "You have arrived at a four-way stop intersection at the same time as the driver to your left. Who should be given the right of way?",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/"
+  },
+  {
+    "sourceStart": 1060,
+    "sourceEnd": 1063,
+    "question": "When a traffic signal isn't working at an intersection, you should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1064,
+    "sourceEnd": 1069,
+    "question": "You are stopped at a red traffic signal. You have checked the intersection to see that it is clear of vehicles and pedestrians. Unless a sign tells you not to, you may then:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-220"
+  },
+  {
+    "sourceStart": 1070,
+    "sourceEnd": 1073,
+    "question": "A traffic-control officer's signal:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1074,
+    "sourceEnd": 1079,
+    "question": "You approach an intersection where you plan to turn right. The traffic light is red. Before turning you must:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-220"
+  },
+  {
+    "sourceStart": 1080,
+    "sourceEnd": 1085,
+    "question": "You are at a red traffic light. The traffic light turns green, but there are still other vehicles in the intersection. You should:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-206"
+  },
+  {
+    "sourceStart": 1086,
+    "sourceEnd": 1090,
+    "question": "You are approaching an intersection when the signal turns yellow. You should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Signs & right of way"
+  },
+  {
+    "sourceStart": 1091,
+    "sourceEnd": 1094,
+    "question": "Implied consent laws are designed to:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1095,
+    "sourceEnd": 1098,
+    "question": "Implied consent means:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1091"
+  },
+  {
+    "sourceStart": 1099,
+    "sourceEnd": 1103,
+    "question": "You are under 21 and you're walking home from a party where you consumed alcohol. What could you be charged with?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1104,
+    "sourceEnd": 1108,
+    "question": "You are under 21 and you're walking home from a party where you consumed alcohol. What could you be charged with?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1109,
+    "sourceEnd": 1112,
+    "question": "What is the Zero Tolerance Law in Michigan?",
+    "decision": "merged",
+    "reason": "Concept covered by ca-31; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1113,
+    "sourceEnd": 1116,
+    "question": "Your most important sense used while driving is:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1181; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1117,
+    "sourceEnd": 1120,
+    "question": "The type of vision that provides the most details in targeting one object is called:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1121,
+    "sourceEnd": 1124,
+    "question": "What type of vision gives you a sense of what speed you are travelling?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1125,
+    "sourceEnd": 1128,
+    "question": "To interpret the traffic picture, you must actively use your:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1181; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1129,
+    "sourceEnd": 1132,
+    "question": "_______ is the area you can see around you.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1133,
+    "sourceEnd": 1136,
+    "question": "When you identify a potential hazard, you must:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1189; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1137,
+    "sourceEnd": 1140,
+    "question": "When you observe a hazard well ahead, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 1141,
+    "sourceEnd": 1144,
+    "question": "When you observe a hazard well ahead, you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1137; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1145,
+    "sourceEnd": 1148,
+    "question": "A driver's field of view should include:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1181"
+  },
+  {
+    "sourceStart": 1149,
+    "sourceEnd": 1152,
+    "question": "Which mirror gives you the best picture of what is happening behind you?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-719; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1153,
+    "sourceEnd": 1156,
+    "question": "The imaginary line that extends from a driver's eyes to a point of focus is a:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1157,
+    "sourceEnd": 1160,
+    "question": "What does searching for hazards in traffic depend on most?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1189"
+  },
+  {
+    "sourceStart": 1161,
+    "sourceEnd": 1164,
+    "question": "When you are looking far and near and side to side you are:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    "sourceStart": 1165,
+    "sourceEnd": 1168,
+    "question": "When you are looking far and near and side to side you are:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1185; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1169,
+    "sourceEnd": 1172,
+    "question": "A curve in the road, slow moving objects, or large utility vehicle ahead may impact your:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-404; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1173,
+    "sourceEnd": 1176,
+    "question": "The ability to handle dangerous traffic situations depends mostly on:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1189"
+  },
+  {
+    "sourceStart": 1177,
+    "sourceEnd": 1180,
+    "question": "While driving on open roadways, you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1185; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1181,
+    "sourceEnd": 1184,
+    "question": "To search the entire traffic scene, a driver needs to pay attention to the areas to:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1185,
+    "sourceEnd": 1188,
+    "question": "In most driving environments, the recommended visual lead is how many seconds ahead?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 1189,
+    "sourceEnd": 1192,
+    "question": "The best way to keep from getting involved in emergency driving situations is to:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1193,
+    "sourceEnd": 1196,
+    "question": "Detecting potentially threatening objects or conditions in traffic mostly depends on:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1189; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1197,
+    "sourceEnd": 1200,
+    "question": "When driving in a parking lot, searching the ground around vehicles can assist with:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-686; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1201,
+    "sourceEnd": 1204,
+    "question": "Ample space to the front, rear, and sides of your vehicle can help to improve the drivers:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-392"
+  },
+  {
+    "sourceStart": 1205,
+    "sourceEnd": 1208,
+    "question": "When encountering rough and slippery road conditions, a driver should:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1209,
+    "sourceEnd": 1213,
+    "question": "A parked car is on your right. What lane position should you move to?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-392; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1214,
+    "sourceEnd": 1217,
+    "question": "If you encounter an aggressive driver who appears agitated, you should:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1759; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1218,
+    "sourceEnd": 1221,
+    "question": "When following a vehicle that blocks your view of the road ahead, it is best to:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1222,
+    "sourceEnd": 1225,
+    "question": "Identify a stationary checkpoint, begin counting when the rear of the vehicle in front of you passes the checkpoint, and count until you pass the checkpoint is a way to determine:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1226,
+    "sourceEnd": 1229,
+    "question": "Following more closely than 3 to 4 seconds behind a vehicle may restrict your:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 1230,
+    "sourceEnd": 1233,
+    "question": "Increasing the speed of your vehicle means you need to:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1226"
+  },
+  {
+    "sourceStart": 1234,
+    "sourceEnd": 1237,
+    "question": "When another driver is tailgating your vehicle, it is best to allow a greater space area to the:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    "sourceStart": 1238,
+    "sourceEnd": 1241,
+    "question": "When passing a large truck, do not return to your lane too quickly because:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1242,
+    "sourceEnd": 1245,
+    "question": "From the time the eyes see a hazard to the time the brain knows it is a hazard is called:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1246,
+    "sourceEnd": 1249,
+    "question": "What is the visual cue that it is safe to re-enter your lane when passing?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Safe driving"
+  },
+  {
+    "sourceStart": 1250,
+    "sourceEnd": 1254,
+    "question": "You are driving 55 MPH on a two-lane roadway, with one lane in each direction, and want to pass the vehicle ahead of you. To pass safely, you need to:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1307"
+  },
+  {
+    "sourceStart": 1255,
+    "sourceEnd": 1258,
+    "question": "Sudden braking or swerving in traffic indicates that the driver is:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1185; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1259,
+    "sourceEnd": 1262,
+    "question": "When attempting to pass another vehicle, the legal maximum speed limit is:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/"
+  },
+  {
+    "sourceStart": 1263,
+    "sourceEnd": 1266,
+    "question": "How much space should you give bicyclists when you pass them?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against laws-and-rules-of-the-road-cont1"
+  },
+  {
+    "sourceStart": 1267,
+    "sourceEnd": 1270,
+    "question": "Unless otherwise posted, the speed limit in a residential area is:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Speed & emergencies"
+  },
+  {
+    "sourceStart": 1271,
+    "sourceEnd": 1274,
+    "question": "Unless otherwise posted, the speed limit in a business district is:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 1275,
+    "sourceEnd": 1278,
+    "question": "The speed limit for a mobile home park or on some roads adjacent to parks is:",
+    "decision": "excluded/replaced",
+    "reason": "Michigan mobile-home-park rule removed."
+  },
+  {
+    "sourceStart": 1279,
+    "sourceEnd": 1282,
+    "question": "Unless otherwise posted, the speed limit in a rural area is:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 1283,
+    "sourceEnd": 1286,
+    "question": "The closer you pass by a hazard, the ___________ your speed should be.",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1287"
+  },
+  {
+    "sourceStart": 1287,
+    "sourceEnd": 1290,
+    "question": "A safe and prudent speed for driving in clear, dry conditions is:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving-cont2"
+  },
+  {
+    "sourceStart": 1291,
+    "sourceEnd": 1294,
+    "question": "When approaching a gravel road, you should:",
+    "decision": "excluded/replaced",
+    "reason": "Incomplete bilingual text; concept retained in a rewritten question where applicable."
+  },
+  {
+    "sourceStart": 1295,
+    "sourceEnd": 1298,
+    "question": "A reasonable and prudent speed for any set of conditions is a speed that gives a driver:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1287; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1299,
+    "sourceEnd": 1302,
+    "question": "The first thing you should do before deciding to pass on a two-lane road is:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1307"
+  },
+  {
+    "sourceStart": 1303,
+    "sourceEnd": 1306,
+    "question": "If a passing vehicle has to cut closely in front of you to avoid oncoming traffic, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 1307,
+    "sourceEnd": 1310,
+    "question": "If safe, you may pass:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 1311,
+    "sourceEnd": 1314,
+    "question": "After passing a vehicle, it is safe to return to your driving lane when:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1246; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1315,
+    "sourceEnd": 1318,
+    "question": "You may pass a vehicle on the right if:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 1319,
+    "sourceEnd": 1322,
+    "question": "Passing on the right of another vehicle by crossing the solid white line that marks the edge of the roadway:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 1323,
+    "sourceEnd": 1326,
+    "question": "Passing on the right at an intersection is allowed:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1315; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1327,
+    "sourceEnd": 1330,
+    "question": "It is prohibited to pass on the right:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1319; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1331,
+    "sourceEnd": 1334,
+    "question": "Which of these statements is true about blind spots?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 1335,
+    "sourceEnd": 1338,
+    "question": "Which of these is the proper way to change lanes?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 1339,
+    "sourceEnd": 1342,
+    "question": "Who yields the right-of-way when drivers enter a travel lane from a parking space?",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    "sourceStart": 1343,
+    "sourceEnd": 1346,
+    "question": "Who yields the right-of-way when drivers enter a travel lane from a parking space?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-264; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1347,
+    "sourceEnd": 1350,
+    "question": "What is the importance of making a blind spot check to the left or right before changing lanes?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1331"
+  },
+  {
+    "sourceStart": 1351,
+    "sourceEnd": 1354,
+    "question": "In a right turn, where will the rear wheels track in relation to the front wheels?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 1355,
+    "sourceEnd": 1359,
+    "question": "You are the first vehicle at an intersection. Which is the best wheel position and vehicle position to take when waiting to make a left turn at a traffic light?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads"
+  },
+  {
+    "sourceStart": 1360,
+    "sourceEnd": 1364,
+    "question": "You are the first vehicle at an intersection. Which is the best wheel position and vehicle position to take when waiting to make a left turn at a traffic light?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1355; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1365,
+    "sourceEnd": 1368,
+    "question": "Before turning left, it is important to:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 1369,
+    "sourceEnd": 1372,
+    "question": "When driving in traffic and preparing to turn, your last check before turning is:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-198; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1373,
+    "sourceEnd": 1376,
+    "question": "To make a left turn from a one-way street, you should turn from:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 1377,
+    "sourceEnd": 1380,
+    "question": "To make a right turn, you should start your turn in the farthest right lane and complete it in the:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/"
+  },
+  {
+    "sourceStart": 1381,
+    "sourceEnd": 1384,
+    "question": "You may turn right from a lane other than the far-right lane:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Lanes & turns"
+  },
+  {
+    "sourceStart": 1385,
+    "sourceEnd": 1388,
+    "question": "When can a turn be made from a lane other than the far left or right lane?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1381; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1389,
+    "sourceEnd": 1392,
+    "question": "What method is the safest and easiest to make a turnabout?",
+    "decision": "excluded/replaced",
+    "reason": "Unsupported safest-turnabout ranking."
+  },
+  {
+    "sourceStart": 1393,
+    "sourceEnd": 1396,
+    "question": "The safest type of turnabout in heavy traffic is:",
+    "decision": "excluded/replaced",
+    "reason": "Unsupported safest-turnabout ranking."
+  },
+  {
+    "sourceStart": 1397,
+    "sourceEnd": 1400,
+    "question": "What is the first thing to consider when thinking about making a U- turn?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Parking & backing"
+  },
+  {
+    "sourceStart": 1401,
+    "sourceEnd": 1404,
+    "question": "When preparing to make a 3-pt. turnaround, you should:",
+    "decision": "excluded/replaced",
+    "reason": "Three-point procedure not prescribed by handbook."
+  },
+  {
+    "sourceStart": 1405,
+    "sourceEnd": 1408,
+    "question": "When preparing to make a 3-pt. turnaround, you should:",
+    "decision": "excluded/replaced",
+    "reason": "Duplicate three-point procedure."
+  },
+  {
+    "sourceStart": 1409,
+    "sourceEnd": 1412,
+    "question": "Turn your wheels to the left when you park:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Parking & backing"
+  },
+  {
+    "sourceStart": 1413,
+    "sourceEnd": 1417,
+    "question": "When you are parallel parked, how close to the curb should you be? Within__________.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads-cont1"
+  },
+  {
+    "sourceStart": 1418,
+    "sourceEnd": 1422,
+    "question": "You want to back out of an angled parking space on a street with two-way traffic. You should always back slowly and look:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads-cont1"
+  },
+  {
+    "sourceStart": 1423,
+    "sourceEnd": 1426,
+    "question": "When preparing to parallel park, position your vehicle _______ from the vehicle you will park behind.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against navigating-the-roads-cont1"
+  },
+  {
+    "sourceStart": 1427,
+    "sourceEnd": 1430,
+    "question": "Due to lack of driving experience, the largest category for young driver fatal crashes is?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1431,
+    "sourceEnd": 1434,
+    "question": "For every 500 miles driven, the average driver has at least ______ near collision(s).",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1435,
+    "sourceEnd": 1438,
+    "question": "The most dangerous time period for young driver fatal crashes in Michigan is what three-hour period?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1439,
+    "sourceEnd": 1442,
+    "question": "When driving at night, you do not have the advantage of color and contrast to aid in your:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 1443,
+    "sourceEnd": 1446,
+    "question": "When driving at night, you do not have the advantage of color and contrast to aid in your:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1439; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1447,
+    "sourceEnd": 1450,
+    "question": "Before you purchase a vehicle, you should research the vehicle's",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1451,
+    "sourceEnd": 1454,
+    "question": "The percentage of young male drivers involved in a fatal crash in Michigan is ______ young female drivers.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1455,
+    "sourceEnd": 1458,
+    "question": "The percentage of young male drivers involved in a fatal crash in Michigan is ______ young female drivers.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1459,
+    "sourceEnd": 1462,
+    "question": "Research suggests brain development may not be complete until age _____ ?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1463,
+    "sourceEnd": 1466,
+    "question": "Brain power associated with driving ____ when a driver listens to someone talking.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1667; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1467,
+    "sourceEnd": 1470,
+    "question": "Brain power associated with driving ____ when a driver listens to someone talking.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1667; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1471,
+    "sourceEnd": 1474,
+    "question": "A teen's crash risk is higher if they own their own vehicle.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1475,
+    "sourceEnd": 1478,
+    "question": "The restrictions on a Level 2 license in Michigan is to promote____________driving",
+    "decision": "merged",
+    "reason": "Concept covered by bank-641; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1479,
+    "sourceEnd": 1482,
+    "question": "The most hazardous time to drive your car is on ___________, accounting for more than half of all crashes",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1483,
+    "sourceEnd": 1486,
+    "question": "A new driver requires approximately _______ years to develop average driving skills",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1487,
+    "sourceEnd": 1490,
+    "question": "How often is alcohol a factor in vehicle crash deaths?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1491,
+    "sourceEnd": 1494,
+    "question": "The amount of ______ in your blood is measured by BAC.",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Alcohol & drugs"
+  },
+  {
+    "sourceStart": 1495,
+    "sourceEnd": 1498,
+    "question": "Driving after drinking increases your risk of a crash, therefore, you should not drive after you have consumed:",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Alcohol & drugs"
+  },
+  {
+    "sourceStart": 1499,
+    "sourceEnd": 1502,
+    "question": "The effects of alcohol begin with:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1495; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1503,
+    "sourceEnd": 1506,
+    "question": "Alcohol affects muscle control, which muscles are more likely to be affected?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1495; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1507,
+    "sourceEnd": 1510,
+    "question": "If a driver is unable to judge how far the stop sign is from them due to alcohol, what type of impairment do they have?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1495; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1511,
+    "sourceEnd": 1514,
+    "question": "If a male and female weigh the same and consume the same amount of alcohol, the female's BAC will be:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1515,
+    "sourceEnd": 1518,
+    "question": "A person's weight affects their BAC because:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1519,
+    "sourceEnd": 1522,
+    "question": "Which of the following actions should be taken if a friend or relative has been drinking?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1527"
+  },
+  {
+    "sourceStart": 1523,
+    "sourceEnd": 1526,
+    "question": "If you are unable to prevent a person who has been drinking from driving, you should:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1703"
+  },
+  {
+    "sourceStart": 1527,
+    "sourceEnd": 1530,
+    "question": "If you have been drinking alcohol, which is an option you should choose to get home?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Alcohol & drugs"
+  },
+  {
+    "sourceStart": 1531,
+    "sourceEnd": 1534,
+    "question": "Which of these is the best option to get home if you have been drinking alcohol?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1527"
+  },
+  {
+    "sourceStart": 1535,
+    "sourceEnd": 1538,
+    "question": "If you are under 21, and refuse the preliminary breath test at the road side, you will receive 2-points on your _______?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1091; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1539,
+    "sourceEnd": 1544,
+    "question": "You are driving a friend home after they have been drinking. They have an unopened beer in their lap when you get pulled over. The Michigan Minor In Possession (MIP) law means that:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1545,
+    "sourceEnd": 1548,
+    "question": "The Implied Consent Law penalizes drivers for:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1091"
+  },
+  {
+    "sourceStart": 1549,
+    "sourceEnd": 1552,
+    "question": "If you are younger than 21 and operating a vehicle with any bodily alcohol content, you will receive 4 points on your _________.",
+    "decision": "merged",
+    "reason": "Concept covered by ca-31; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1553,
+    "sourceEnd": 1556,
+    "question": "A driver could be charged with ___________ for driving after consuming marijuana.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1557,
+    "sourceEnd": 1560,
+    "question": "Driving while impaired by marijuana in your system could result in being charged with:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1553; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1561,
+    "sourceEnd": 1564,
+    "question": "Teens who use marijuana can experience:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1553; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1565,
+    "sourceEnd": 1568,
+    "question": "After consuming marijuana, drivers tend to:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1553; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1569,
+    "sourceEnd": 1572,
+    "question": "Combining one or more drugs can cause a synergistic effect on your body, meaning:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1614; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1573,
+    "sourceEnd": 1576,
+    "question": "Prescription medicines and over-the-counter drugs can reduce your ability to drive safely by:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1577,
+    "sourceEnd": 1580,
+    "question": "How could inhalant drugs affect the task of driving?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1581,
+    "sourceEnd": 1584,
+    "question": "How could inhalant drugs affect the task of driving?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1585,
+    "sourceEnd": 1589,
+    "question": "Hallucinogens are mind-altering drugs. How can this affect the driver?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1590,
+    "sourceEnd": 1593,
+    "question": "A Drug Recognition Expert is trained to accurately recognize the effects of ______ interactions in a person",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1594,
+    "sourceEnd": 1597,
+    "question": "A Drug Recognition Expert is trained to recognize:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1598,
+    "sourceEnd": 1601,
+    "question": "A Drug Recognition Expert is trained to recognize:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1602,
+    "sourceEnd": 1605,
+    "question": "A Drug Recognition Expert is trained to examine a person's __________ to determine the use of a some specific drugs.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1606,
+    "sourceEnd": 1609,
+    "question": "The consumption of some specific drugs can be revealed through the examination of a person's:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1610,
+    "sourceEnd": 1613,
+    "question": "Before you take any prescription or over the counter drugs you should:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1573"
+  },
+  {
+    "sourceStart": 1614,
+    "sourceEnd": 1617,
+    "question": "Taking two or more drugs together may:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1618,
+    "sourceEnd": 1621,
+    "question": "Marijuana is a gateway drug and may:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1622,
+    "sourceEnd": 1625,
+    "question": "Using drugs such as alcohol, marijuana, and tobacco can ___________ drug problems.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1626,
+    "sourceEnd": 1630,
+    "question": "You have consumed drugs that will affect your driving ability. Who is responsible for preventing you from driving?",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1573"
+  },
+  {
+    "sourceStart": 1631,
+    "sourceEnd": 1634,
+    "question": "Do not _____________ for prohibiting the use of drugs in your vehicle",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1635; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1635,
+    "sourceEnd": 1638,
+    "question": "If you are about to get into someone's vehicle and you see or suspect drug use:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1639,
+    "sourceEnd": 1642,
+    "question": "If you are a passenger and the driver begins using drugs while driving, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1643,
+    "sourceEnd": 1646,
+    "question": "Distracted driving may cause drivers to fail to see an important traffic event such as:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 1647,
+    "sourceEnd": 1650,
+    "question": "Distracted drivers may not see traffic events such as:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1643; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1651,
+    "sourceEnd": 1654,
+    "question": "A distracted driver may not see important traffic events such as:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1643; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1655,
+    "sourceEnd": 1658,
+    "question": "A distracted driver may be able to \"look\" at the road ahead without \"______\" what the traffic scene is trying to say.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1643; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1659,
+    "sourceEnd": 1662,
+    "question": "After using voice commands to make a call, send a text, or change the music, the ______ can last up to 27 seconds?",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1663,
+    "sourceEnd": 1666,
+    "question": "_________ distractions can persist for as long as 27 seconds after a driver finishes using voice-based technology.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1667,
+    "sourceEnd": 1670,
+    "question": "Which of these is distracted driving?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Driver readiness"
+  },
+  {
+    "sourceStart": 1671,
+    "sourceEnd": 1674,
+    "question": "Which of the following distractions is most likely to cause a young driver crash?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1675; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1675,
+    "sourceEnd": 1678,
+    "question": "One of the most important ways to reduce distractions while driving is:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 1679,
+    "sourceEnd": 1682,
+    "question": "If you have a passenger or animal that needs your attention while driving, you should:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 1683,
+    "sourceEnd": 1686,
+    "question": "Regarding distracted driving, it is important that a driver always maintain:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1667; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1687,
+    "sourceEnd": 1690,
+    "question": "Which of the following is the most effective way to prevent becoming distracted by a cell phone while driving?",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1675; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1691,
+    "sourceEnd": 1694,
+    "question": "If you encounter a suspected distracted driver, your first step should be to:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against safe-driving"
+  },
+  {
+    "sourceStart": 1695,
+    "sourceEnd": 1698,
+    "question": "Establish more space between you and a nearby distracted driver to _________ your chance of a collision.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1691; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1699,
+    "sourceEnd": 1702,
+    "question": "Driving requires full concentration in order to:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1667; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1703,
+    "sourceEnd": 1707,
+    "question": "You suspect a nearby driver is drunk. You should create more space from the vehicle, obtain information about the vehicle, and ________.",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against alcohol-and-drugs"
+  },
+  {
+    "sourceStart": 1708,
+    "sourceEnd": 1712,
+    "question": "You suspect a nearby driver is drunk. You should create more space from the vehicle, obtain information about the vehicle, and ________.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1703; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1713,
+    "sourceEnd": 1717,
+    "question": "You are driving and become tired. What is an effective way to remain awake?",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 1718,
+    "sourceEnd": 1721,
+    "question": "How can being tired while behind-the-wheel affect your driving ability?",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Driver readiness"
+  },
+  {
+    "sourceStart": 1722,
+    "sourceEnd": 1725,
+    "question": "Research shows that being awake for 18 hours produces impairment approximately equal to a BAC of _____.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1726,
+    "sourceEnd": 1729,
+    "question": "Drivers ________ are the group most likely to fall asleep while driving.",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1713; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1730,
+    "sourceEnd": 1733,
+    "question": "To help the driver maintain control of emotions while driving, passengers can help by:",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1747; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1734,
+    "sourceEnd": 1737,
+    "question": "Emotions may affect a driver's ability to drive safely by:",
+    "decision": "retained",
+    "reason": "Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/"
+  },
+  {
+    "sourceStart": 1738,
+    "sourceEnd": 1741,
+    "question": "Exceeding the speed limit, following too closely, and failing to obey traffic controls are examples of:",
+    "decision": "adapted",
+    "reason": "California rewrite; checked against introduction-to-driving"
+  },
+  {
+    "sourceStart": 1742,
+    "sourceEnd": 1746,
+    "question": "A driver loses control of their emotions and attempts to harm another driver. ?What is this called",
+    "decision": "merged",
+    "reason": "Concept covered by bank-1759; original wording or unsupported detail removed."
+  },
+  {
+    "sourceStart": 1747,
+    "sourceEnd": 1750,
+    "question": "?What can a driver do to control emotions while driving",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Driver readiness"
+  },
+  {
+    "sourceStart": 1751,
+    "sourceEnd": 1754,
+    "question": "?What is the best way to deal with another driver's road rage",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1759"
+  },
+  {
+    "sourceStart": 1755,
+    "sourceEnd": 1758,
+    "question": "When confronted by an aggressive driver, the first thing you should do is:",
+    "decision": "merged",
+    "reason": "Equivalent concept covered by bank-1759"
+  },
+  {
+    "sourceStart": 1759,
+    "sourceEnd": 1762,
+    "question": "Which of these should you do if you encounter an aggressive ?driver",
+    "decision": "retained",
+    "reason": "Retained; reviewed under Driver readiness"
+  },
+  {
+    "sourceStart": 1763,
+    "sourceEnd": 1766,
+    "question": "In Michigan, in order to become a Gift of Life donor you must be ?what age",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1767,
+    "sourceEnd": 1770,
+    "question": "In Michigan, if you are under 18 and want to be an organ donor, indicate your choice when you apply for a driver's license and let your__________ know.",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  },
+  {
+    "sourceStart": 1771,
+    "sourceEnd": 1774,
+    "question": "?If you choose to be an organ donor, what is the cost to your family",
+    "decision": "excluded/replaced",
+    "reason": "Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+  },
+  {
+    "sourceStart": 1775,
+    "sourceEnd": 1778,
+    "question": "Choosing to be an organ donor in Michigan can be done when you apply for your:",
+    "decision": "excluded/replaced",
+    "reason": "Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+  }
+]

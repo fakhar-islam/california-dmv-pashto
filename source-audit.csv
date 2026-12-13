@@ -1,0 +1,434 @@
+﻿sourceStart,sourceEnd,question,decision,reason
+1,4,"When approaching a crosswalk where a blind pedestrian is waiting to cross, you must:",retained,Retained; reviewed under Sharing the road
+5,8,"If you see a pedestrian with a guide dog or white cane waiting to cross at a corner, you should:",merged,Concept covered by bank-1; original wording or unsupported detail removed.
+9,12,You must yield to a pedestrian using a white cane or guide dog:,merged,Equivalent concept covered by bank-1
+13,16,"When approaching a person crossing the street who is using a white cane or using a guide dog, you should:",merged,Equivalent concept covered by bank-1
+17,20,What makes it difficult for vehicle drivers to judge a motorcycle's ?speed and distance,retained,Retained; reviewed under Sharing the road
+21,24,"When a motorcyclist is passing your vehicle, you should:",adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+25,28,"When you are following a motorcyclist, you should:",retained,Retained; reviewed under Sharing the road
+29,32,"When on the roadway, motorcycle operators:",retained,Retained; reviewed under Sharing the road
+33,36,"When on the roadway, motorcycle operators:",merged,Concept covered by bank-29; original wording or unsupported detail removed.
+37,40,"When a school bus is stopped on the side of the road with its red lights flashing , you must:",adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+41,45,You are approaching a school bus with its yellow hazard warning lights flashing. You should:,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+46,50,You are approaching a school bus with its yellow hazard warning lights flashing. You should:,merged,Concept covered by bank-41; original wording or unsupported detail removed.
+51,54,The overhead yellow lights on a school bus indicate:,merged,Equivalent concept covered by bank-41
+55,58,The overhead yellow lights on a school bus indicate:,merged,Concept covered by bank-41; original wording or unsupported detail removed.
+59,62,You do not have to stop for a school bus that has:,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+63,66,You must yield the right-of-way to an approaching emergency vehicle by:,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+67,70,You do not have to stop for an emergency vehicle that is:,excluded/replaced,Michigan divided-road emergency exemption is not used.
+71,74,"When encountering a stationary emergency vehicle, the Michigan Move Over Law requires that drivers:",adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+75,78,"When traveling on a 2-lane roadway and an emergency vehicle is approaching, you should:",merged,Equivalent concept covered by bank-63
+79,82,The driver of a large truck will have the most difficulty seeing:,retained,Retained; reviewed under Sharing the road
+83,86,Why should you stay out of the open space to the right of a tractor- trailer at an intersection?,retained,Retained; reviewed under Sharing the road
+87,92,A large truck is traveling in the middle lane of three lanes of traffic going in the same direction. You want to pass. It is best to pass:,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+93,98,You are coming to an intersection (vehicle A). You see a tractor-trailer (vehicle B) coming to the intersection from the left and starting to turn right. What should you expect from the tractor-trailer?,merged,Equivalent concept covered by bank-83
+99,102,Stop no closer than __________ feet from a railroad crossing if a train is approaching.,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+103,106,"When approaching an unprotected railroad crossing without lights or barricades, you should:",retained,Retained; reviewed under Sharing the road
+107,110,"When traffic is slow and heavy and you must cross railroad tracks before reaching the intersection, you should:",retained,Retained; reviewed under Sharing the road
+111,114,"When approaching a railroad crossing that has gates lowered with signals flashing and bells ringing, you should:",retained,Retained; reviewed under Sharing the road
+115,120,"You're intending to go straight at the next intersection. Facing a green traffic light, a funeral procession is crossing from left to right. You:",adapted,California rewrite; checked against laws-and-rules-of-the-road
+121,124,How should you approach farm machinery in the roadway?,retained,Retained; reviewed under Sharing the road
+125,128,Where might you encounter equestrians?,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+129,132,Where might you encounter equestrians?,merged,Concept covered by bank-125; original wording or unsupported detail removed.
+133,136,"If a large animal appears in your path of travel, concentrate on ___________ and maintaining directional control of your vehicle.",adapted,California rewrite; checked against safe-driving-cont2
+137,140,"When pulled over by the police, where should your hands be as the officer approaches your vehicle?",retained,Retained; reviewed under Sharing the road
+141,144,Where should you stop if you are being pulled over?,retained,Retained; reviewed under Sharing the road
+145,148,Which of the following is an unsafe location to pull over for a traffic stop?,retained,Retained; reviewed under Sharing the road
+149,152,What documents are you required to show during a traffic stop?,retained,Retained; reviewed under Sharing the road
+153,156,Where should you stop your vehicle at an intersection controlled by a stop sign with a crosswalk?,retained,Retained; reviewed under Signs & right of way
+157,160,Where should you stop your vehicle at an intersection controlled by a stop sign with a sidewalk?,merged,Equivalent concept covered by bank-153
+161,164,Where should you stop your vehicle at an intersection controlled by a stop sign with a stop line?,merged,Equivalent concept covered by bank-153
+165,168,Where should you stop your vehicle at an intersection controlled only by a stop sign?,merged,Equivalent concept covered by bank-153
+169,172,Where should you stop your vehicle at an intersection controlled only by a stop sign?,merged,Concept covered by bank-153; original wording or unsupported detail removed.
+173,176,A traffic signal that has been green for some time is:,merged,Concept covered by bank-1086; original wording or unsupported detail removed.
+177,180,"Before turning at a T intersection from a stop, you should look:",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/
+181,184,"Before entering a four-way intersection from a stop, you should look:",merged,Equivalent concept covered by bank-198
+185,189,"You are stopped at a stop sign. Before making a right turn, you should look:",merged,Equivalent concept covered by bank-198
+190,193,Why should you check your rearview mirror after a turn?,merged,Concept covered by bank-719; original wording or unsupported detail removed.
+194,197,"When making a left turn at an intersection onto a two-way street, you should:",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/
+198,201,"When making a right turn at an intersection onto a two-way street, you should:",adapted,California rewrite; checked against navigating-the-roads
+202,205,"When crossing a road, you should select a gap that is large enough so other road users:",retained,Retained; reviewed under Lanes & turns
+206,210,You are planning to drive through an intersection. Do not enter the intersection:,retained,Retained; reviewed under Signs & right of way
+211,215,The pedestrian is in the middle of the street when your traffic signal changes to green. You should:,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/
+216,219,When is it legal to turn left on a red traffic signal?,adapted,California rewrite; checked against navigating-the-roads
+220,223,When is it legal to turn right on a red traffic signal?,adapted,California rewrite; checked against laws-and-rules-of-the-road
+224,227,What is a benefit of intersections that utilize a Michigan Left?,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+228,231,Why are Michigan Left intersections safer than a left turn at a traditional intersection?,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+232,235,"Unless otherwise marked, a Michigan Left is designed for:",excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+236,239,"A Michigan Left, unless otherwise marked is designed for _______.",excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+240,243,"At a roundabout, you may most likely see:",merged,Equivalent concept covered by bank-252
+244,247,"In a multiple lane roundabout, you should:",adapted,California rewrite; checked against laws-and-rules-of-the-road
+248,251,What benefits do roundabouts offer?,merged,Concept covered by bank-252; original wording or unsupported detail removed.
+252,255,When should you enter a roundabout?,retained,Retained; reviewed under Signs & right of way
+256,259,"When merging onto a freeway, your vehicle speed should be:",retained,Retained; reviewed under Lanes & turns
+260,263,A weave lane on a freeway is very dangerous because:,merged,Concept covered by bank-276; original wording or unsupported detail removed.
+264,267,"When merging onto a freeway, who must give right-of-way?",retained,Retained; reviewed under Lanes & turns
+268,271,"If you are entering an expressway and the acceleration lane is short, you will need:",merged,Concept covered by bank-272; original wording or unsupported detail removed.
+272,275,"If you are entering a freeway and the acceleration lane is short, you will need:",adapted,California rewrite; checked against navigating-the-roads
+276,279,"If you are in the far-right lane on a freeway, and want to changes lanes into the middle lane, be especially aware of:",retained,Retained; reviewed under Lanes & turns
+280,283,Which lane should you drive in if you're traveling on a 3-lane freeway?,adapted,California rewrite; checked against navigating-the-roads
+284,287,Which lane should you drive in if you're traveling on a 3-lane freeway?,merged,Concept covered by bank-280; original wording or unsupported detail removed.
+288,291,You need to identify hazards farther ahead when driving at faster speeds because you:,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/
+292,295,"When driving in the far right lane of a freeway, you:",retained,Retained; reviewed under Lanes & turns
+296,299,"When exiting a freeway, when should you signal?",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/
+300,303,When exiting a freeway:,merged,Concept covered by bank-304; original wording or unsupported detail removed.
+304,307,"When getting ready to exit from a freeway, you should:",retained,Retained; reviewed under Lanes & turns
+308,312,"While driving on an expressway, the exit ramp you want to use is entirely blocked my traffic. To avoid creating a hazard you should:",merged,Concept covered by bank-313; original wording or unsupported detail removed.
+313,317,"While driving on a freeway, the exit ramp you want to use is entirely blocked by traffic. To avoid creating a hazard you should:",adapted,California rewrite; checked against navigating-the-roads
+318,321,When driving in rain turn on your:,retained,Retained; reviewed under Safe driving
+322,325,"After you drive through a puddle, you should _________ the brakes.",adapted,California rewrite; checked against safe-driving
+326,329,A roadway is most slippery:,retained,Retained; reviewed under Safe driving
+330,333,A roadway is most slippery:,merged,Concept covered by bank-326; original wording or unsupported detail removed.
+334,337,"When it's raining, your choice of speed should be influenced most by the:",merged,Concept covered by bank-1287; original wording or unsupported detail removed.
+338,341,"On freezing, wet days, which of the following roadways is most likely to hide spots of ice?",merged,Concept covered by bank-342; original wording or unsupported detail removed.
+342,345,Why is black ice so dangerous?,adapted,California rewrite; checked against safe-driving
+346,349,How can you reduce your risk while driving in snow?,retained,Retained; reviewed under Safe driving
+350,353,Why should you clear snow and ice off of your entire vehicle before driving?,adapted,California rewrite; checked against safe-driving
+354,357,"If the oncoming driver at night fails to use low beam headlights, you can attempt to reduce glare by:",merged,Equivalent concept covered by bank-358
+358,361,"At night, if an oncoming vehicle fails to dim its high beam headlights, you should look:",retained,Retained; reviewed under Safe driving
+362,367,It is night. A vehicle coming toward you has its high beam headlights on which makes it hard to see the road ahead. You should look:,merged,Concept covered by bank-358; original wording or unsupported detail removed.
+368,371,"When facing the high-beam headlights of oncoming traffic, which action is best?",merged,Equivalent concept covered by bank-358
+372,375,What is the largest cause of crashes while driving in fog?,adapted,California rewrite; checked against safe-driving
+376,379,What is the best advice for drivers when a heavy fog occurs?,retained,Retained; reviewed under Safe driving
+380,383,How can you reduce sun glare while driving?,adapted,California rewrite; checked against safe-driving
+384,387,"If the sun is ahead of you, how should you position the sun visor while driving?",merged,Concept covered by bank-380; original wording or unsupported detail removed.
+388,391,What challenges does city driving have?,merged,Concept covered by bank-1181; original wording or unsupported detail removed.
+392,395,Managing space wisely in city traffic:,retained,Retained; reviewed under Safe driving
+396,399,"Before turning right in an urban area with a bike lane, you should:",retained,Retained; reviewed under Safe driving
+400,403,"In urban areas, who are frequent road users besides passenger vehicles?",excluded/replaced,General urban-road-user trivia; sharing-road topics covered.
+404,407,"On a rural road, it is more difficult to recover from an error because:",adapted,California rewrite; checked against safe-driving-cont2
+408,411,"On a rural road, utility lines, mailboxes and reflectors give clues to the location of:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+412,415,Driving on rural roadways can be especially hazardous due to:,merged,Concept covered by bank-404; original wording or unsupported detail removed.
+416,419,Which of the following helps determine a safe speed in a rural environment?,merged,Equivalent concept covered by bank-1287
+420,423,Which of the following helps determine a safe speed in a rural environment?,merged,Concept covered by bank-1287; original wording or unsupported detail removed.
+424,427,What is the most common type of crash in a construction zone?,excluded/replaced,Unsupported most-common-crash statistic.
+428,431,How can you reduce risk while driving through a construction zone?,retained,Retained; reviewed under Safe driving
+432,435,How can you reduce risk while driving through a construction zone?,merged,Concept covered by bank-428; original wording or unsupported detail removed.
+436,440,"You are driving on a freeway and approaching a construction zone. The speed limit may reduce to ____ mph when workers are present, yet allow traffic to return to the normally posted speed when workers are absent.",adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+441,444,"When driving through freeway work zones, you should:",retained,Retained; reviewed under Safe driving
+445,448,You can get a little better traction on wet roads by driving:,excluded/replaced,Tire-track claim not supported by handbook.
+449,452,"When roads are slippery, you should:",merged,Equivalent concept covered by bank-495
+453,456,A good indication that hydroplaning can occur is when:,adapted,California rewrite; checked against safe-driving
+457,460,How can you reduce your risk of hydroplaning?,retained,Retained; reviewed under Safe driving
+461,464,Most shoulders have _____ traction than the paved roadway which can make off-road situations dangerous.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+465,468,How should you hold the steering wheel in an off-road recovery situation?,retained,Retained; reviewed under Speed & emergencies
+469,472,"If you must stop suddenly and your vehicle is equipped with ABS, you should:",adapted,California rewrite; checked against safe-driving
+473,476,"If you must stop suddenly and your vehicle is equipped with ABS, you should:",merged,Concept covered by bank-469; original wording or unsupported detail removed.
+477,480,"If you must stop suddenly and your vehicle is not equipped with ABS, you should:",excluded/replaced,Model-dependent non-ABS technique; use owner manual.
+481,485,Your vehicle is skidding. What should you do?,merged,Equivalent concept covered by bank-491
+486,490,Your vehicle is skidding. What should you do?,merged,Concept covered by bank-491; original wording or unsupported detail removed.
+491,494,"If your vehicle starts to lose traction on the roadway, you should:",retained,Retained; reviewed under Speed & emergencies
+495,498,The best way to prevent skidding on a slippery road surface is:,retained,Retained; reviewed under Speed & emergencies
+499,502,The primary problem associated with front-wheel lock up when braking on a slick surface is:,adapted,California rewrite; checked against safe-driving
+503,506,The primary problem associated with front-wheel lock up when braking on a slick surface is:,merged,Concept covered by bank-499; original wording or unsupported detail removed.
+507,510,"If you experience a vehicle breakdown, what is the top priority?",retained,Retained; reviewed under Speed & emergencies
+511,514,"If you experience a vehicle breakdown, how can you help other roadway users safely see you?",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont2/
+515,518,"When the temperature light comes on as you are driving, it usually means that the:",adapted,California rewrite; checked against safe-driving-cont2
+519,522,What action should you take first if the accelerator sticks and you need to stop quickly?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+523,526,What should you do if your headlights fail?,excluded/replaced,Headlight failure procedure not specified by handbook.
+527,530,Why is it dangerous to drive with one brake light out?,merged,Concept covered by bank-763; original wording or unsupported detail removed.
+531,534,"If your vehicle's brakes fail completely, you may be able to stop safely by:",adapted,California rewrite; checked against safe-driving
+535,538,"If your vehicle's brakes fail completely, you may be able to stop safely by:",merged,Concept covered by bank-531; original wording or unsupported detail removed.
+539,542,"If you experience sudden brake failure while driving, you should:",merged,Concept covered by bank-531; original wording or unsupported detail removed.
+543,546,"If a front tire blows out, you might feel:",merged,Concept covered by bank-555; original wording or unsupported detail removed.
+547,550,"If a rear tire blows out, you might experience:",merged,Concept covered by bank-555; original wording or unsupported detail removed.
+551,554,"When a tire blowout occurs, the first thing you should do is:",merged,Concept covered by bank-555; original wording or unsupported detail removed.
+555,558,"When you have a tire blowout, what should you do first?",retained,Retained; reviewed under Speed & emergencies
+559,562,"If you must leave the roadway at a high speed and no open space is available, you should:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+563,566,"The best way to control consequences of a collision if you cannot avoid it, is to:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+567,572,You are driving in two-way traffic. An oncoming driver drifts into your lane and is headed straight for you. ?Which is a good rule to remember,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+573,576,"If you must leave the roadway at high speed with no open space to travel, choose to hit a small object with:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+577,580,?Which of the following is the most important part of your vehicle,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+581,584,?How often should you check the air pressure in your vehicle's tires,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+585,588,You can check your tire's tread depth using a:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+589,592,Proper tread depth in your vehicle's tires helps to maintain traction ______ and,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+593,596,"As vehicle technology advances, it is important for drivers to understand their vehicle's systems, including:",merged,Concept covered by bank-605; original wording or unsupported detail removed.
+597,600,How can a driver learn about the technology systems in their ?vehicle,merged,Concept covered by bank-605; original wording or unsupported detail removed.
+601,604,Anytime a safety or driver assistance technology is activated it can be a sign that:,merged,Concept covered by bank-605; original wording or unsupported detail removed.
+605,608,"Regarding the current technology in vehicles, who is responsible for driving?",adapted,California rewrite; checked against introduction-to-driving
+609,612,Will the Tire Pressure Monitory Systems always alert you when your tires aren't at the correct pressure?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+613,616,Lane departure warning systems work by reading the lane lines on the road with ____________.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+617,620,"When the blind spot warning system detects a vehicle in your blind spot, you'll typically see a warning light on the _________ mirror.",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+621,624,Some automatic emergency steering systems only activate after a driver has initiated:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+625,628,What vehicle technology is ESC?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+629,632,The overwhelming majority of crashes are the result of:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+633,636,What is the benefit of Automatic Emergency Braking (AEB)?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+637,640,"If the left turn crash avoidance system detects a potential collision, it may prevent the crash by:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+641,644,Who can your driving coach be while on a Level 1 License?,adapted,California rewrite; checked against introduction-to-driving
+645,648,"While on a Level 1 License, what age must your licensed driving coach be?",merged,Concept covered by bank-641; original wording or unsupported detail removed.
+649,652,Kelsey's Law requires that a driver on a Level _______ License may not use their cell phone while driving.,adapted,California rewrite; checked against safe-driving-cont2
+653,656,Kelsey's Law bans _______________ for Level 1 and 2 Intermediate licensed drivers.,merged,Concept covered by bank-649; original wording or unsupported detail removed.
+657,660,PDA stands for:,merged,Concept covered by bank-1189; original wording or unsupported detail removed.
+661,664,"How does the Perceive, Decide and Act system benefit the driver?",merged,Concept covered by bank-1189; original wording or unsupported detail removed.
+665,668,PDA stands for:,merged,Concept covered by bank-1189; original wording or unsupported detail removed.
+669,673,"While driving, a trash can blows into your path. Which of these is the first step in organizing your driving brain to avoid hitting the trash can?",merged,Concept covered by bank-1189; original wording or unsupported detail removed.
+674,677,"When parked at a curb, which direction should you approach to enter the vehicle?",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+678,681,Tread worn down to the wear bars means your tires:,excluded/replaced,Wear-bar specification not in handbook.
+682,685,"While performing your pre-driving check, you can accurately determine your tire pressure by:",excluded/replaced,Tire gauge question not directly supported by handbook.
+686,689,"Each time you drive, make a pre-driving check of:",adapted,California rewrite; checked against introduction-to-driving
+690,694,You have a vehicle with a push button start. Before pushing the start button:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+695,698,A common error in vehicles with push button start is that a driver may forget to:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+699,702,"When properly adjusted, head restraints provide the most protection when a vehicle:",excluded/replaced,Head-restraint impact-direction trivia not specified.
+703,706,"When driving a vehicle with air bags, you are safest when seated:",retained,Retained; reviewed under Passenger safety
+707,710,Which one of the following is an advantage of using the enhanced mirror setting?,merged,Concept covered by bank-1331; original wording or unsupported detail removed.
+711,714,You adjust the mirrors:,merged,Concept covered by bank-686; original wording or unsupported detail removed.
+715,718,Your vehicle's outside mirrors should be adjusted in a way that:,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont1/
+719,722,Which of the following is true regarding mirrors?,retained,Retained; reviewed under Passenger safety
+723,726,Air bags are designed to:,adapted,California rewrite; checked against safe-driving-cont1
+727,730,"If the head restraint is adjusted properly, it should:",excluded/replaced,Head restraint geometry not specified.
+731,734,Your seat should be adjusted so:,excluded/replaced,Pedal/heel geometry not specified.
+735,738,Safety belts provide maximum protection when you are seated:,adapted,California rewrite; checked against safe-driving-cont1
+739,742,When preparing to move your vehicle:,merged,Concept covered by bank-686; original wording or unsupported detail removed.
+743,746,"In inclement weather, is it safe to use cruise control?",merged,Concept covered by bank-1287; original wording or unsupported detail removed.
+747,750,What is the dead pedal?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+751,754,Which foot should you use to control the accelerator and brake pedals?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+755,758,Emergency flashers will warn other drivers:,merged,Equivalent concept covered by bank-507
+759,762,Which of these is an appropriate use of the horn?,retained,Retained; reviewed under Driver readiness
+763,766,When should you use your low-beam headlights?,adapted,California rewrite; checked against safe-driving
+767,770,How far before a turn should you signal?,retained,Retained; reviewed under Driver readiness
+771,774,How far before a turn should you signal?,merged,Concept covered by bank-767; original wording or unsupported detail removed.
+775,778,A good habit is to _____ before your gas gauge reaches a quarter of a tank.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+779,782,"When the temperature light comes on as you are driving, it usually means that the:",merged,Concept covered by bank-515; original wording or unsupported detail removed.
+783,786,"If the red parking brake light is on, what does this indicate?",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+787,790,If you're not familiar with the vehicle's instrument panel:,merged,Concept covered by bank-605; original wording or unsupported detail removed.
+791,794,A body at rest tends to remain at rest is defined as:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+795,798,______ is the primary reason that safety belts are important to a driver in a crash.,adapted,California rewrite; checked against safe-driving-cont1
+799,802,"Unless traction of the tires on the road is great enough to overcome _______, the car will slide to the outside of the turn.",merged,Concept covered by bank-495; original wording or unsupported detail removed.
+803,806,"The more ____________ a moving object has, the harder it is to stop.",adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+807,810,The best time to adjust speed to steer through a curve is:,merged,Equivalent concept covered by bank-819
+811,814,Most collisions occur at curves because:,merged,Concept covered by bank-819; original wording or unsupported detail removed.
+815,818,A vehicle driven into a curve tends to ________________.,merged,Concept covered by bank-819; original wording or unsupported detail removed.
+819,822,"On a sharp curve, you should use your brakes to slow your vehicle:",retained,Retained; reviewed under Safe driving
+823,826,"When you brake, the weight of your vehicle shifts to the:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+827,830,"When you accelerate, the weight of your vehicle shifts:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+831,834,"When you turn, the weight of your vehicle shifts:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+835,838,What is the danger of braking and turning at the same time?,merged,Concept covered by bank-495; original wording or unsupported detail removed.
+839,842,"To drive straight forward, you should look:",merged,Equivalent concept covered by bank-851
+843,846,"While turning right, turning the steering wheel too slowly will cause you to:",merged,Concept covered by bank-198; original wording or unsupported detail removed.
+847,850,"If you feel a vibration of the tires through the steering wheel, that may be an indicator that the:",excluded/replaced,Vibration has multiple possible causes.
+851,854,"To steer a vehicle smoothly and precisely, look:",retained,Retained; reviewed under Safe driving
+855,858,When accelerating it is important to know:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+859,862,"To make small adjustments while parking, use:",merged,Concept covered by bank-1423; original wording or unsupported detail removed.
+863,866,To complete a pass in high-speed traffic use:,merged,Concept covered by bank-1307; original wording or unsupported detail removed.
+867,870,To slowly exit a parking space use:,merged,Concept covered by bank-1423; original wording or unsupported detail removed.
+871,874,Deceleration can be done by braking or:,merged,Concept covered by bank-1303; original wording or unsupported detail removed.
+875,878,"Using the ""Squeeze"" braking technique rather than slamming the brake to the floor will assist in:",merged,Concept covered by bank-495; original wording or unsupported detail removed.
+879,882,Proper braking requires that the ____________ of the food is on the pedal:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+883,886,Proper braking requires that the ____________ of the foot is on the pedal:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+887,890,"To control brake pressure, use your:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+891,894,Which steering technique is correct when backing?,merged,Concept covered by bank-1418; original wording or unsupported detail removed.
+895,898,"While backing, to see clearly in the direction your vehicle is moving:",merged,Equivalent concept covered by bank-1418
+899,902,"If you are backing up and want the rear of the vehicle to go left, be aware that the front of the vehicle:",merged,Concept covered by bank-1418; original wording or unsupported detail removed.
+903,906,"When steering in reverse, vehicle movement is ______ compared to steering forward.",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+907,910,"When the driver is exiting a vehicle, use __________ to ensure body position is turned to view traffic from the rear",merged,Concept covered by bank-927; original wording or unsupported detail removed.
+911,914,"The ""Dutch Reach"" provides a way for a driver to ensure safety of ___________before they exiting the vehicle",merged,Concept covered by bank-927; original wording or unsupported detail removed.
+915,918,When parked at a curb the driver should use the Dutch Reach by using _____ to open the door.,merged,Concept covered by bank-927; original wording or unsupported detail removed.
+919,922,Who should use the Dutch Reach when exiting the vehicle to avoid striking an approaching bicyclist?,merged,Concept covered by bank-927; original wording or unsupported detail removed.
+923,926,"After putting your vehicle in park, check to see that _________ to avoid problems when you return.",merged,Concept covered by bank-686; original wording or unsupported detail removed.
+927,930,Before exiting your vehicle:,retained,Retained; reviewed under Parking & backing
+931,934,"Before exiting your vehicle, ensure that children under ____ exit the vehicle or are supervised by someone 13 or older.",adapted,California rewrite; checked against safe-driving-cont1
+935,938,"When parking next to another vehicle, to avoid ""door dings"":",merged,Concept covered by bank-927; original wording or unsupported detail removed.
+939,942,"Signs, signals, and road markings provide information:",merged,Concept covered by bank-963; original wording or unsupported detail removed.
+943,946,"Signs, signals, and road markings provide information:",merged,Concept covered by bank-963; original wording or unsupported detail removed.
+947,950,The purpose of traffic control devices is to:,merged,Concept covered by bank-963; original wording or unsupported detail removed.
+951,954,What does this traffic sign mean?,adapted,California rewrite; checked against laws-and-rules-of-the-road
+955,958,What does this traffic sign mean?,merged,Concept covered by bank-951; original wording or unsupported detail removed.
+959,962,A yellow pennant shaped sign means:,excluded/replaced,Sign shape not shown in handbook text; avoid missing image dependency.
+963,966,The purpose of a regulatory sign is to:,retained,Retained; reviewed under Signs & right of way
+967,970,?Which of these is an example of a regulatory sign,retained,Retained; reviewed under Signs & right of way
+971,974,Warning signs warn drivers:,retained,Retained; reviewed under Signs & right of way
+975,978,The purpose of a guide sign is to:,excluded/replaced,Guide-sign topic not directly supported by handbook.
+979,982,?What does a flashing red traffic signal mean,merged,Equivalent concept covered by bank-983
+983,986,?What should you do at a flashing red traffic signal,retained,Retained; reviewed under Signs & right of way
+987,990,A flashing yellow turn arrow tells you oncoming through traffic has a:,merged,Concept covered by bank-991; original wording or unsupported detail removed.
+991,994,A flashing yellow arrow in the left turn lane:,adapted,California rewrite; checked against laws-and-rules-of-the-road
+995,998,A flashing yellow arrow in the left turn lane:,merged,Concept covered by bank-991; original wording or unsupported detail removed.
+999,1002,A solid white line between lanes of traffic moving in the same direction:,adapted,California rewrite; checked against navigating-the-roads
+1003,1006,Broken white lines:,retained,Retained; reviewed under Signs & right of way
+1007,1010,Yellow lines separate:,retained,Retained; reviewed under Signs & right of way
+1011,1014,A broken yellow line means:,retained,Retained; reviewed under Signs & right of way
+1015,1018,"In Michigan, a driver's license is issued and regulated by:",excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1019,1022,"Serving as proof that a driver is financially responsible and can pay for damages resulting from a crash, Michigan requires that all drivers carry:",adapted,California rewrite; checked against financial-responsibility-insurance-requirements-and-collisions
+1023,1026,Passing state licensing requirements means a new driver is _______ driver.,excluded/replaced,License skill-level opinion not a California law.
+1027,1030,"In Michigan, carrying proof of automobile insurance is required by law to prove that the driver can be _________________ damages caused by a crash",merged,Equivalent concept covered by bank-1019
+1031,1034,Right of way laws are written:,merged,Concept covered by bank-1043; original wording or unsupported detail removed.
+1035,1038,Yielding the right of way means:,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/
+1039,1042,You have the right of way only:,merged,Concept covered by bank-1043; original wording or unsupported detail removed.
+1043,1046,When should you yield your legal right of way?,retained,Retained; reviewed under Signs & right of way
+1047,1050,When should you yield your legal right of way?,merged,Concept covered by bank-1043; original wording or unsupported detail removed.
+1051,1054,"If two vehicles approach an uncontrolled intersection at approximately the same time, who must yield?",retained,Retained; reviewed under Signs & right of way
+1055,1059,You have arrived at a four-way stop intersection at the same time as the driver to your left. Who should be given the right of way?,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/laws-and-rules-of-the-road/
+1060,1063,"When a traffic signal isn't working at an intersection, you should:",retained,Retained; reviewed under Signs & right of way
+1064,1069,"You are stopped at a red traffic signal. You have checked the intersection to see that it is clear of vehicles and pedestrians. Unless a sign tells you not to, you may then:",merged,Equivalent concept covered by bank-220
+1070,1073,A traffic-control officer's signal:,retained,Retained; reviewed under Signs & right of way
+1074,1079,You approach an intersection where you plan to turn right. The traffic light is red. Before turning you must:,merged,Equivalent concept covered by bank-220
+1080,1085,"You are at a red traffic light. The traffic light turns green, but there are still other vehicles in the intersection. You should:",merged,Equivalent concept covered by bank-206
+1086,1090,You are approaching an intersection when the signal turns yellow. You should:,retained,Retained; reviewed under Signs & right of way
+1091,1094,Implied consent laws are designed to:,adapted,California rewrite; checked against alcohol-and-drugs
+1095,1098,Implied consent means:,merged,Equivalent concept covered by bank-1091
+1099,1103,You are under 21 and you're walking home from a party where you consumed alcohol. What could you be charged with?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1104,1108,You are under 21 and you're walking home from a party where you consumed alcohol. What could you be charged with?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1109,1112,What is the Zero Tolerance Law in Michigan?,merged,Concept covered by ca-31; original wording or unsupported detail removed.
+1113,1116,Your most important sense used while driving is:,merged,Concept covered by bank-1181; original wording or unsupported detail removed.
+1117,1120,The type of vision that provides the most details in targeting one object is called:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1121,1124,What type of vision gives you a sense of what speed you are travelling?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1125,1128,"To interpret the traffic picture, you must actively use your:",merged,Concept covered by bank-1181; original wording or unsupported detail removed.
+1129,1132,_______ is the area you can see around you.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1133,1136,"When you identify a potential hazard, you must:",merged,Concept covered by bank-1189; original wording or unsupported detail removed.
+1137,1140,"When you observe a hazard well ahead, you should:",adapted,California rewrite; checked against safe-driving
+1141,1144,"When you observe a hazard well ahead, you should:",merged,Concept covered by bank-1137; original wording or unsupported detail removed.
+1145,1148,A driver's field of view should include:,merged,Equivalent concept covered by bank-1181
+1149,1152,Which mirror gives you the best picture of what is happening behind you?,merged,Concept covered by bank-719; original wording or unsupported detail removed.
+1153,1156,The imaginary line that extends from a driver's eyes to a point of focus is a:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1157,1160,What does searching for hazards in traffic depend on most?,merged,Equivalent concept covered by bank-1189
+1161,1164,When you are looking far and near and side to side you are:,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/
+1165,1168,When you are looking far and near and side to side you are:,merged,Concept covered by bank-1185; original wording or unsupported detail removed.
+1169,1172,"A curve in the road, slow moving objects, or large utility vehicle ahead may impact your:",merged,Concept covered by bank-404; original wording or unsupported detail removed.
+1173,1176,The ability to handle dangerous traffic situations depends mostly on:,merged,Equivalent concept covered by bank-1189
+1177,1180,"While driving on open roadways, you should:",merged,Concept covered by bank-1185; original wording or unsupported detail removed.
+1181,1184,"To search the entire traffic scene, a driver needs to pay attention to the areas to:",retained,Retained; reviewed under Safe driving
+1185,1188,"In most driving environments, the recommended visual lead is how many seconds ahead?",adapted,California rewrite; checked against safe-driving
+1189,1192,The best way to keep from getting involved in emergency driving situations is to:,retained,Retained; reviewed under Safe driving
+1193,1196,Detecting potentially threatening objects or conditions in traffic mostly depends on:,merged,Concept covered by bank-1189; original wording or unsupported detail removed.
+1197,1200,"When driving in a parking lot, searching the ground around vehicles can assist with:",merged,Concept covered by bank-686; original wording or unsupported detail removed.
+1201,1204,"Ample space to the front, rear, and sides of your vehicle can help to improve the drivers:",merged,Equivalent concept covered by bank-392
+1205,1208,"When encountering rough and slippery road conditions, a driver should:",retained,Retained; reviewed under Safe driving
+1209,1213,A parked car is on your right. What lane position should you move to?,merged,Concept covered by bank-392; original wording or unsupported detail removed.
+1214,1217,"If you encounter an aggressive driver who appears agitated, you should:",merged,Concept covered by bank-1759; original wording or unsupported detail removed.
+1218,1221,"When following a vehicle that blocks your view of the road ahead, it is best to:",retained,Retained; reviewed under Safe driving
+1222,1225,"Identify a stationary checkpoint, begin counting when the rear of the vehicle in front of you passes the checkpoint, and count until you pass the checkpoint is a way to determine:",retained,Retained; reviewed under Safe driving
+1226,1229,Following more closely than 3 to 4 seconds behind a vehicle may restrict your:,adapted,California rewrite; checked against safe-driving
+1230,1233,Increasing the speed of your vehicle means you need to:,merged,Equivalent concept covered by bank-1226
+1234,1237,"When another driver is tailgating your vehicle, it is best to allow a greater space area to the:",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/
+1238,1241,"When passing a large truck, do not return to your lane too quickly because:",retained,Retained; reviewed under Safe driving
+1242,1245,From the time the eyes see a hazard to the time the brain knows it is a hazard is called:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1246,1249,What is the visual cue that it is safe to re-enter your lane when passing?,retained,Retained; reviewed under Safe driving
+1250,1254,"You are driving 55 MPH on a two-lane roadway, with one lane in each direction, and want to pass the vehicle ahead of you. To pass safely, you need to:",merged,Equivalent concept covered by bank-1307
+1255,1258,Sudden braking or swerving in traffic indicates that the driver is:,merged,Concept covered by bank-1185; original wording or unsupported detail removed.
+1259,1262,"When attempting to pass another vehicle, the legal maximum speed limit is:",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/
+1263,1266,How much space should you give bicyclists when you pass them?,adapted,California rewrite; checked against laws-and-rules-of-the-road-cont1
+1267,1270,"Unless otherwise posted, the speed limit in a residential area is:",retained,Retained; reviewed under Speed & emergencies
+1271,1274,"Unless otherwise posted, the speed limit in a business district is:",adapted,California rewrite; checked against safe-driving-cont2
+1275,1278,The speed limit for a mobile home park or on some roads adjacent to parks is:,excluded/replaced,Michigan mobile-home-park rule removed.
+1279,1282,"Unless otherwise posted, the speed limit in a rural area is:",adapted,California rewrite; checked against safe-driving-cont2
+1283,1286,"The closer you pass by a hazard, the ___________ your speed should be.",merged,Equivalent concept covered by bank-1287
+1287,1290,"A safe and prudent speed for driving in clear, dry conditions is:",adapted,California rewrite; checked against safe-driving-cont2
+1291,1294,"When approaching a gravel road, you should:",excluded/replaced,Incomplete bilingual text; concept retained in a rewritten question where applicable.
+1295,1298,A reasonable and prudent speed for any set of conditions is a speed that gives a driver:,merged,Concept covered by bank-1287; original wording or unsupported detail removed.
+1299,1302,The first thing you should do before deciding to pass on a two-lane road is:,merged,Equivalent concept covered by bank-1307
+1303,1306,"If a passing vehicle has to cut closely in front of you to avoid oncoming traffic, you should:",adapted,California rewrite; checked against safe-driving
+1307,1310,"If safe, you may pass:",adapted,California rewrite; checked against navigating-the-roads
+1311,1314,"After passing a vehicle, it is safe to return to your driving lane when:",merged,Concept covered by bank-1246; original wording or unsupported detail removed.
+1315,1318,You may pass a vehicle on the right if:,retained,Retained; reviewed under Lanes & turns
+1319,1322,Passing on the right of another vehicle by crossing the solid white line that marks the edge of the roadway:,adapted,California rewrite; checked against navigating-the-roads
+1323,1326,Passing on the right at an intersection is allowed:,merged,Concept covered by bank-1315; original wording or unsupported detail removed.
+1327,1330,It is prohibited to pass on the right:,merged,Concept covered by bank-1319; original wording or unsupported detail removed.
+1331,1334,Which of these statements is true about blind spots?,retained,Retained; reviewed under Lanes & turns
+1335,1338,Which of these is the proper way to change lanes?,adapted,California rewrite; checked against navigating-the-roads
+1339,1342,Who yields the right-of-way when drivers enter a travel lane from a parking space?,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/
+1343,1346,Who yields the right-of-way when drivers enter a travel lane from a parking space?,merged,Concept covered by bank-264; original wording or unsupported detail removed.
+1347,1350,What is the importance of making a blind spot check to the left or right before changing lanes?,merged,Equivalent concept covered by bank-1331
+1351,1354,"In a right turn, where will the rear wheels track in relation to the front wheels?",retained,Retained; reviewed under Lanes & turns
+1355,1359,You are the first vehicle at an intersection. Which is the best wheel position and vehicle position to take when waiting to make a left turn at a traffic light?,adapted,California rewrite; checked against navigating-the-roads
+1360,1364,You are the first vehicle at an intersection. Which is the best wheel position and vehicle position to take when waiting to make a left turn at a traffic light?,merged,Concept covered by bank-1355; original wording or unsupported detail removed.
+1365,1368,"Before turning left, it is important to:",retained,Retained; reviewed under Lanes & turns
+1369,1372,"When driving in traffic and preparing to turn, your last check before turning is:",merged,Concept covered by bank-198; original wording or unsupported detail removed.
+1373,1376,"To make a left turn from a one-way street, you should turn from:",retained,Retained; reviewed under Lanes & turns
+1377,1380,"To make a right turn, you should start your turn in the farthest right lane and complete it in the:",retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/
+1381,1384,You may turn right from a lane other than the far-right lane:,retained,Retained; reviewed under Lanes & turns
+1385,1388,When can a turn be made from a lane other than the far left or right lane?,merged,Concept covered by bank-1381; original wording or unsupported detail removed.
+1389,1392,What method is the safest and easiest to make a turnabout?,excluded/replaced,Unsupported safest-turnabout ranking.
+1393,1396,The safest type of turnabout in heavy traffic is:,excluded/replaced,Unsupported safest-turnabout ranking.
+1397,1400,What is the first thing to consider when thinking about making a U- turn?,retained,Retained; reviewed under Parking & backing
+1401,1404,"When preparing to make a 3-pt. turnaround, you should:",excluded/replaced,Three-point procedure not prescribed by handbook.
+1405,1408,"When preparing to make a 3-pt. turnaround, you should:",excluded/replaced,Duplicate three-point procedure.
+1409,1412,Turn your wheels to the left when you park:,retained,Retained; reviewed under Parking & backing
+1413,1417,"When you are parallel parked, how close to the curb should you be? Within__________.",adapted,California rewrite; checked against navigating-the-roads-cont1
+1418,1422,You want to back out of an angled parking space on a street with two-way traffic. You should always back slowly and look:,adapted,California rewrite; checked against navigating-the-roads-cont1
+1423,1426,"When preparing to parallel park, position your vehicle _______ from the vehicle you will park behind.",adapted,California rewrite; checked against navigating-the-roads-cont1
+1427,1430,"Due to lack of driving experience, the largest category for young driver fatal crashes is?",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1431,1434,"For every 500 miles driven, the average driver has at least ______ near collision(s).",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1435,1438,The most dangerous time period for young driver fatal crashes in Michigan is what three-hour period?,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1439,1442,"When driving at night, you do not have the advantage of color and contrast to aid in your:",adapted,California rewrite; checked against safe-driving
+1443,1446,"When driving at night, you do not have the advantage of color and contrast to aid in your:",merged,Concept covered by bank-1439; original wording or unsupported detail removed.
+1447,1450,"Before you purchase a vehicle, you should research the vehicle's",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1451,1454,The percentage of young male drivers involved in a fatal crash in Michigan is ______ young female drivers.,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1455,1458,The percentage of young male drivers involved in a fatal crash in Michigan is ______ young female drivers.,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1459,1462,Research suggests brain development may not be complete until age _____ ?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1463,1466,Brain power associated with driving ____ when a driver listens to someone talking.,merged,Concept covered by bank-1667; original wording or unsupported detail removed.
+1467,1470,Brain power associated with driving ____ when a driver listens to someone talking.,merged,Concept covered by bank-1667; original wording or unsupported detail removed.
+1471,1474,A teen's crash risk is higher if they own their own vehicle.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1475,1478,The restrictions on a Level 2 license in Michigan is to promote____________driving,merged,Concept covered by bank-641; original wording or unsupported detail removed.
+1479,1482,"The most hazardous time to drive your car is on ___________, accounting for more than half of all crashes",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1483,1486,A new driver requires approximately _______ years to develop average driving skills,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1487,1490,How often is alcohol a factor in vehicle crash deaths?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1491,1494,The amount of ______ in your blood is measured by BAC.,retained,Retained; reviewed under Alcohol & drugs
+1495,1498,"Driving after drinking increases your risk of a crash, therefore, you should not drive after you have consumed:",retained,Retained; reviewed under Alcohol & drugs
+1499,1502,The effects of alcohol begin with:,merged,Concept covered by bank-1495; original wording or unsupported detail removed.
+1503,1506,"Alcohol affects muscle control, which muscles are more likely to be affected?",merged,Concept covered by bank-1495; original wording or unsupported detail removed.
+1507,1510,"If a driver is unable to judge how far the stop sign is from them due to alcohol, what type of impairment do they have?",merged,Concept covered by bank-1495; original wording or unsupported detail removed.
+1511,1514,"If a male and female weigh the same and consume the same amount of alcohol, the female's BAC will be:",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1515,1518,A person's weight affects their BAC because:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1519,1522,Which of the following actions should be taken if a friend or relative has been drinking?,merged,Equivalent concept covered by bank-1527
+1523,1526,"If you are unable to prevent a person who has been drinking from driving, you should:",merged,Equivalent concept covered by bank-1703
+1527,1530,"If you have been drinking alcohol, which is an option you should choose to get home?",retained,Retained; reviewed under Alcohol & drugs
+1531,1534,Which of these is the best option to get home if you have been drinking alcohol?,merged,Equivalent concept covered by bank-1527
+1535,1538,"If you are under 21, and refuse the preliminary breath test at the road side, you will receive 2-points on your _______?",merged,Concept covered by bank-1091; original wording or unsupported detail removed.
+1539,1544,You are driving a friend home after they have been drinking. They have an unopened beer in their lap when you get pulled over. The Michigan Minor In Possession (MIP) law means that:,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1545,1548,The Implied Consent Law penalizes drivers for:,merged,Equivalent concept covered by bank-1091
+1549,1552,"If you are younger than 21 and operating a vehicle with any bodily alcohol content, you will receive 4 points on your _________.",merged,Concept covered by ca-31; original wording or unsupported detail removed.
+1553,1556,A driver could be charged with ___________ for driving after consuming marijuana.,adapted,California rewrite; checked against alcohol-and-drugs
+1557,1560,Driving while impaired by marijuana in your system could result in being charged with:,merged,Concept covered by bank-1553; original wording or unsupported detail removed.
+1561,1564,Teens who use marijuana can experience:,merged,Concept covered by bank-1553; original wording or unsupported detail removed.
+1565,1568,"After consuming marijuana, drivers tend to:",merged,Concept covered by bank-1553; original wording or unsupported detail removed.
+1569,1572,"Combining one or more drugs can cause a synergistic effect on your body, meaning:",merged,Concept covered by bank-1614; original wording or unsupported detail removed.
+1573,1576,Prescription medicines and over-the-counter drugs can reduce your ability to drive safely by:,adapted,California rewrite; checked against alcohol-and-drugs
+1577,1580,How could inhalant drugs affect the task of driving?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1581,1584,How could inhalant drugs affect the task of driving?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1585,1589,Hallucinogens are mind-altering drugs. How can this affect the driver?,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1590,1593,A Drug Recognition Expert is trained to accurately recognize the effects of ______ interactions in a person,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1594,1597,A Drug Recognition Expert is trained to recognize:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1598,1601,A Drug Recognition Expert is trained to recognize:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1602,1605,A Drug Recognition Expert is trained to examine a person's __________ to determine the use of a some specific drugs.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1606,1609,The consumption of some specific drugs can be revealed through the examination of a person's:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1610,1613,Before you take any prescription or over the counter drugs you should:,merged,Equivalent concept covered by bank-1573
+1614,1617,Taking two or more drugs together may:,adapted,California rewrite; checked against alcohol-and-drugs
+1618,1621,Marijuana is a gateway drug and may:,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1622,1625,"Using drugs such as alcohol, marijuana, and tobacco can ___________ drug problems.",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1626,1630,You have consumed drugs that will affect your driving ability. Who is responsible for preventing you from driving?,merged,Equivalent concept covered by bank-1573
+1631,1634,Do not _____________ for prohibiting the use of drugs in your vehicle,merged,Concept covered by bank-1635; original wording or unsupported detail removed.
+1635,1638,If you are about to get into someone's vehicle and you see or suspect drug use:,adapted,California rewrite; checked against alcohol-and-drugs
+1639,1642,"If you are a passenger and the driver begins using drugs while driving, you should:",adapted,California rewrite; checked against alcohol-and-drugs
+1643,1646,Distracted driving may cause drivers to fail to see an important traffic event such as:,adapted,California rewrite; checked against introduction-to-driving
+1647,1650,Distracted drivers may not see traffic events such as:,merged,Concept covered by bank-1643; original wording or unsupported detail removed.
+1651,1654,A distracted driver may not see important traffic events such as:,merged,Concept covered by bank-1643; original wording or unsupported detail removed.
+1655,1658,"A distracted driver may be able to ""look"" at the road ahead without ""______"" what the traffic scene is trying to say.",merged,Concept covered by bank-1643; original wording or unsupported detail removed.
+1659,1662,"After using voice commands to make a call, send a text, or change the music, the ______ can last up to 27 seconds?",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1663,1666,_________ distractions can persist for as long as 27 seconds after a driver finishes using voice-based technology.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1667,1670,Which of these is distracted driving?,retained,Retained; reviewed under Driver readiness
+1671,1674,Which of the following distractions is most likely to cause a young driver crash?,merged,Concept covered by bank-1675; original wording or unsupported detail removed.
+1675,1678,One of the most important ways to reduce distractions while driving is:,adapted,California rewrite; checked against introduction-to-driving
+1679,1682,"If you have a passenger or animal that needs your attention while driving, you should:",adapted,California rewrite; checked against introduction-to-driving
+1683,1686,"Regarding distracted driving, it is important that a driver always maintain:",merged,Concept covered by bank-1667; original wording or unsupported detail removed.
+1687,1690,Which of the following is the most effective way to prevent becoming distracted by a cell phone while driving?,merged,Concept covered by bank-1675; original wording or unsupported detail removed.
+1691,1694,"If you encounter a suspected distracted driver, your first step should be to:",adapted,California rewrite; checked against safe-driving
+1695,1698,Establish more space between you and a nearby distracted driver to _________ your chance of a collision.,merged,Concept covered by bank-1691; original wording or unsupported detail removed.
+1699,1702,Driving requires full concentration in order to:,merged,Concept covered by bank-1667; original wording or unsupported detail removed.
+1703,1707,"You suspect a nearby driver is drunk. You should create more space from the vehicle, obtain information about the vehicle, and ________.",adapted,California rewrite; checked against alcohol-and-drugs
+1708,1712,"You suspect a nearby driver is drunk. You should create more space from the vehicle, obtain information about the vehicle, and ________.",merged,Concept covered by bank-1703; original wording or unsupported detail removed.
+1713,1717,You are driving and become tired. What is an effective way to remain awake?,adapted,California rewrite; checked against introduction-to-driving
+1718,1721,How can being tired while behind-the-wheel affect your driving ability?,retained,Retained; reviewed under Driver readiness
+1722,1725,Research shows that being awake for 18 hours produces impairment approximately equal to a BAC of _____.,excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1726,1729,Drivers ________ are the group most likely to fall asleep while driving.,merged,Concept covered by bank-1713; original wording or unsupported detail removed.
+1730,1733,"To help the driver maintain control of emotions while driving, passengers can help by:",merged,Concept covered by bank-1747; original wording or unsupported detail removed.
+1734,1737,Emotions may affect a driver's ability to drive safely by:,retained,Distinct California-supported action or scenario; https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/introduction-to-driving/
+1738,1741,"Exceeding the speed limit, following too closely, and failing to obey traffic controls are examples of:",adapted,California rewrite; checked against introduction-to-driving
+1742,1746,A driver loses control of their emotions and attempts to harm another driver. ?What is this called,merged,Concept covered by bank-1759; original wording or unsupported detail removed.
+1747,1750,?What can a driver do to control emotions while driving,retained,Retained; reviewed under Driver readiness
+1751,1754,?What is the best way to deal with another driver's road rage,merged,Equivalent concept covered by bank-1759
+1755,1758,"When confronted by an aggressive driver, the first thing you should do is:",merged,Equivalent concept covered by bank-1759
+1759,1762,Which of these should you do if you encounter an aggressive ?driver,retained,Retained; reviewed under Driver readiness
+1763,1766,"In Michigan, in order to become a Gift of Life donor you must be ?what age",excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1767,1770,"In Michigan, if you are under 18 and want to be an organ donor, indicate your choice when you apply for a driver's license and let your__________ know.",excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
+1771,1774,"?If you choose to be an organ donor, what is the cost to your family",excluded/replaced,"Removed: source technical, medical, statistical, or curriculum-specific claim is not established by the California handbook; no answer assumed."
+1775,1778,Choosing to be an organ donor in Michigan can be done when you apply for your:,excluded/replaced,"Removed: Michigan-specific licensing, route design, statistics, or donor rule."
