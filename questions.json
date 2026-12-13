@@ -742,7 +742,7 @@
       }
     ],
     "answer": 2,
-    "explanation": "لارښود د پولیسو د تم لپاره بشپړ ښي غاړې ته تګ سپاري، حتی که په HOV لین کې یاست. د چپ غاړې پر ځای خوندي ښی ځای وټاکئ.",
+    "explanation": "لارښود د پولیسو د تم لپاره بشپړ ښي غاړې ته تګ سپاري، حتی که په د څو سپرلیو موټرو ځانګړي لین کې یاست. د چپ غاړې پر ځای خوندي ښی ځای وټاکئ.",
     "topic": "Sharing the road",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/",
     "origin": "Attached bank; California review",
@@ -819,7 +819,7 @@
       180
     ],
     "en": "Before turning at a T intersection from a stop, you should look:",
-    "ps": "تاسو باید، درې لارې ته وګرځئT مخکې له دې چې د یو ودریدو ځای څخه د :وګورئ",
+    "ps": "په درې لارې کې له تم کېدو وروسته، تر تاوېدو مخکې کومو خواوو ته وګورئ؟",
     "choices": [
       {
         "en": "right, left, and right again.",
@@ -831,7 +831,7 @@
       },
       {
         "en": "left, right, and left again.",
-        "ps": "ښي او بیا کیڼ ته،کیڼ"
+        "ps": "لومړی کیڼ، بیا ښي او بیا کیڼ لوري ته"
       }
     ],
     "answer": 2,
@@ -2032,7 +2032,7 @@
       472
     ],
     "en": "With four-wheel ABS, how should you brake hard in an emergency?",
-    "ps": "د څلورو څرخونو ABS سره په بیړني حالت کې څنګه بریک ووهئ؟",
+    "ps": "د څلورو څرخونو د څرخونو د بندېدو ضد سیستم سره په بیړني حالت کې څنګه بریک ووهئ؟",
     "choices": [
       {
         "en": "Apply firm steady pressure",
@@ -2048,7 +2048,7 @@
       }
     ],
     "answer": 0,
-    "explanation": "د څلورو څرخونو ABS د څرخونو قفل کېدل کنټرولوي. د موټر لارښود وګورئ چې کوم ډول ABS لري.",
+    "explanation": "د څلورو څرخونو د څرخونو د بندېدو ضد سیستم د څرخونو قفل کېدل کنټرولوي. د موټر لارښود وګورئ چې کوم ډول د څرخونو د بندېدو ضد سیستم لري.",
     "topic": "Safe driving",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
     "origin": "Attached bank; rewritten for California",
@@ -2819,7 +2819,7 @@
       },
       {
         "en": "turn the ignition to the accessory position.",
-        "ps": ") ته واړوئACC( د چالانولو سویچ د لوازمو موقعیت"
+        "ps": "کیلي د برېښنايي وسایلو د چالانولو حالت ته واړوئ"
       }
     ],
     "answer": 0,
@@ -3844,7 +3844,7 @@
       },
       {
         "en": "20 mph over the posted speed limit.",
-        "ps": "میله فی ساعت) زیات20( mph 20 د ځړول شوي سرعت حد څخه"
+        "ps": "له ټاکلي حد څخه په ساعت کې ۲۰ میله زیات"
       }
     ],
     "answer": 0,
@@ -3898,15 +3898,15 @@
     "choices": [
       {
         "en": "35 MPH.",
-        "ps": "MPH 35"
+        "ps": "په ساعت کې 35 میله"
       },
       {
         "en": "30 MPH.",
-        "ps": "MPH 30"
+        "ps": "په ساعت کې 30 میله"
       },
       {
         "en": "25 MPH.",
-        "ps": "MPH 25"
+        "ps": "په ساعت کې 25 میله"
       }
     ],
     "answer": 2,
@@ -4438,7 +4438,7 @@
       }
     ],
     "answer": 2,
-    "explanation": "لومړی وګورئ چې U تاو قانوني دی. که قانوني هم وي، لید، واټن او د نورو خونديتوب باید مناسب وي.",
+    "explanation": "لومړی وګورئ چې بېرته تاو قانوني دی. که قانوني هم وي، لید، واټن او د نورو خونديتوب باید مناسب وي.",
     "topic": "Parking & backing",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads-cont1/",
     "origin": "Attached bank; California review",
@@ -4610,7 +4610,7 @@
       1494
     ],
     "en": "The amount of ______ in your blood is measured by BAC.",
-    "ps": "لخوا اندازه کیږيBAC ستاسو په وینه کې د ______ مقدار د",
+    "ps": "د وینې د الکولو په ازموینه کې د کوم شي اندازه معلومېږي؟",
     "choices": [
       {
         "en": "sugar",
@@ -4626,7 +4626,7 @@
       }
     ],
     "answer": 1,
-    "explanation": "BAC په وینه کې د الکول اندازه ده. دا د وینې د شکر اندازه نه ده او لږ الکول هم پر چلولو اغېز لرلی شي.",
+    "explanation": "دا ازموینه په وینه کې د الکولو اندازه ښيي. لږ الکول هم پر موټر چلولو اغېز کوي.",
     "topic": "Alcohol & drugs",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/",
     "origin": "Attached bank; California review",
@@ -5279,7 +5279,7 @@
     "id": "ca-3",
     "sourceSegments": [],
     "en": "At an uncontrolled T intersection, who has the right of way?",
-    "ps": "بې نښو T څلورلارې کې څوک د تېرېدو حق لري؟",
+    "ps": "په بې نښو درې لارې کې څوک د تېرېدو حق لري؟",
     "choices": [
       {
         "en": "Traffic on the through road",
@@ -5633,7 +5633,7 @@
       }
     ],
     "answer": 0,
-    "explanation": "دا د سړک خنډ ګڼل کېږي. پرې مه چلوئ او له پاسه یې کیڼ یا U تاو مه کوئ.",
+    "explanation": "دا د سړک خنډ ګڼل کېږي. پرې مه چلوئ او له پاسه یې کیڼ یا بېرته تاو مه کوئ.",
     "topic": "Lanes & turns",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/navigating-the-roads/",
     "origin": "Additional California handbook question",
@@ -6007,7 +6007,7 @@
     "id": "ca-31",
     "sourceSegments": [],
     "en": "For a driver under 21, what BAC level is prohibited by California zero tolerance rules?",
-    "ps": "تر ۲۱ کلن کم چلوونکي لپاره د الکول کوم BAC حد منع دی؟",
+    "ps": "تر ۲۱ کلن کم چلوونکي لپاره په وینه کې د الکولو کومه اندازه منع دی؟",
     "choices": [
       {
         "en": "0.01% or higher",
@@ -6033,7 +6033,7 @@
     "id": "ca-32",
     "sourceSegments": [],
     "en": "For an adult 21 or older driving a personal car, what BAC level is generally illegal?",
-    "ps": "د ۲۱ یا زیات عمر کس د شخصي موټر لپاره عموماً کوم BAC حد ناقانونه دی؟",
+    "ps": "د ۲۱ یا زیات عمر کس د شخصي موټر لپاره عموماً په وینه کې د الکولو کومه اندازه ناقانونه دی؟",
     "choices": [
       {
         "en": "0.08% or higher",
@@ -6049,7 +6049,7 @@
       }
     ],
     "answer": 0,
-    "explanation": "۰٫۰۸ عمومي حد دی، خو تر دې لږ الکول سره هم د کمزورې وړتیا له امله DUI کېدای شي.",
+    "explanation": "۰٫۰۸ عمومي حد دی، خو تر دې لږ الکول سره هم د کمزورې وړتیا له امله د نشې په حالت کې د موټر چلولو جرم ثابتېدای شي.",
     "topic": "Alcohol & drugs",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/alcohol-and-drugs/",
     "origin": "Additional California handbook question",
@@ -6059,7 +6059,7 @@
     "id": "ca-33",
     "sourceSegments": [],
     "en": "Can you be convicted of DUI even below a numerical BAC limit?",
-    "ps": "ایا تر عددي BAC حده ښکته هم د DUI جرم کېدای شي؟",
+    "ps": "که په وینه کې الکول له ټاکلي حد څخه کم وي، بیا هم د نشې په حالت کې پر موټر چلولو محکومېدای شئ؟",
     "choices": [
       {
         "en": "Yes, if your ability to drive is impaired",
@@ -6067,7 +6067,7 @@
       },
       {
         "en": "No, a low BAC always permits driving",
-        "ps": "نه، لږ BAC تل اجازه ورکوي"
+        "ps": "نه، لږ الکول تل اجازه ورکوي"
       },
       {
         "en": "Only if you drive a truck",
@@ -6111,7 +6111,7 @@
     "id": "ca-35",
     "sourceSegments": [],
     "en": "When must you report a qualifying collision to DMV using SR 1?",
-    "ps": "د اړین ټکر SR 1 راپور DMV ته تر څو ورځو ورکړئ؟",
+    "ps": "د اړین ټکر اېس آر ۱ راپور د موټرو ادارې ته تر څو ورځو ورکړئ؟",
     "choices": [
       {
         "en": "Within 10 days",
@@ -6137,7 +6137,7 @@
     "id": "ca-36",
     "sourceSegments": [],
     "en": "Does a minor injury in a collision require an SR 1 report to DMV?",
-    "ps": "په ټکر کې لږ ټپ هم DMV ته SR 1 راپور غواړي؟",
+    "ps": "په ټکر کې لږ ټپ هم د موټرو ادارې ته اېس آر ۱ راپور غواړي؟",
     "choices": [
       {
         "en": "Yes",
@@ -6153,7 +6153,7 @@
       }
     ],
     "answer": 0,
-    "explanation": "هر ټپ، حتی لږ ټپ، د DMV د راپور شرط پوره کوي. د ملامتۍ پرته هر چلوونکی مسؤل دی.",
+    "explanation": "هر ټپ، حتی لږ ټپ، د د موټرو ادارې د راپور شرط پوره کوي. د ملامتۍ پرته هر چلوونکی مسؤل دی.",
     "topic": "Insurance & collisions",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/",
     "origin": "Additional California handbook question",
@@ -6205,7 +6205,7 @@
       }
     ],
     "answer": 0,
-    "explanation": "پولیسو ته د ۲۴ ساعتونو راپور د DMV له لس ورځني SR 1 راپور څخه جلا دی.",
+    "explanation": "پولیسو ته د ۲۴ ساعتونو راپور د د موټرو ادارې له لس ورځني اېس آر ۱ راپور څخه جلا دی.",
     "topic": "Insurance & collisions",
     "reference": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/financial-responsibility-insurance-requirements-and-collisions/",
     "origin": "Additional California handbook question",

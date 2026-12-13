@@ -1,5 +1,5 @@
 /* Bump this version whenever any precached file changes. All URLs are repository-relative. */
-const VERSION='2026-12-13-v2';
+const VERSION='2026-12-13-v4';
 const PREFIX='ca-dmv-'+new URL('./',self.location).pathname+'-';
 const CACHE=PREFIX+VERSION;
 const FILES=['./','./index.html','./style.css','./core.js','./app.js','./questions.json','./questions.js','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/apple-touch-icon.png','./source-audit.json','./README.md'];
